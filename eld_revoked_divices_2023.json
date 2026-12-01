@@ -1,1523 +1,3551 @@
 [
   {
-    "device,model,software,identifier,company": "GFI eLogs,iOS Calamp 4230 and 3030,1919.191121.1,GFI001,GFI Systems Inc."
+    "device": "GFI eLogs",
+    "model": "iOS Calamp 4230 and 3030",
+    "software": "1919.191121.1",
+    "identifier": "GFI001",
+    "company": "GFI Systems Inc."
   },
   {
-    "device,model,software,identifier,company": "CommandGPS ELD,AGCM01,1.4.72 or higher,AGCM01,Linxup"
+    "device": "CommandGPS ELD",
+    "model": "AGCM01",
+    "software": "1.4.72 or higher",
+    "identifier": "AGCM01",
+    "company": "Linxup"
   },
   {
-    "device,model,software,identifier,company": "FleetOperate ELD,JF-2017-01,1,KR1SHN,Jackfruit Systems Inc."
+    "device": "FleetOperate ELD",
+    "model": "JF-2017-01",
+    "software": "1",
+    "identifier": "KR1SHN",
+    "company": "Jackfruit Systems Inc."
   },
   {
-    "device,model,software,identifier,company": "Octo Fleet,OCTOFLEET01,1.0.0,OELD01,\"Octo Telematics North America, LLC\""
+    "device": "Octo Fleet",
+    "model": "OCTOFLEET01",
+    "software": "1.0.0",
+    "identifier": "OELD01",
+    "company": "Octo Telematics North America, LLC"
   },
   {
-    "device,model,software,identifier,company": "TSO ELD,TSO102,1621.6202 or higher,TSO101,TSO MOBILE by Tracking Solutions Corp"
+    "device": "TSO ELD",
+    "model": "TSO102",
+    "software": "1621.6202 or higher",
+    "identifier": "TSO101",
+    "company": "TSO MOBILE by Tracking Solutions Corp"
   },
   {
-    "device,model,software,identifier,company": "OnCommand(R) Connection Electronic Driver Log,XT6372 � VZW LTE,1.1 and higher,OCC001,\"Navistar, Inc.\""
+    "device": "OnCommand(R) Connection Electronic Driver Log",
+    "model": "XT6372 – VZW LTE",
+    "software": "1.1 and higher",
+    "identifier": "OCC001",
+    "company": "Navistar, Inc."
   },
   {
-    "device,model,software,identifier,company": "ELD365,ELD386,2.1.399,ATS001,ELD365"
+    "device": "ELD365",
+    "model": "ELD386",
+    "software": "2.1.399",
+    "identifier": "ATS001",
+    "company": "ELD365"
   },
   {
-    "device,model,software,identifier,company": "Trimble Oil & Gas - WinCE ELD,5531+PD4,20043 or higher,TOGS03,Trimble Oil and Gas Services"
+    "device": "Trimble Oil & Gas - WinCE ELD",
+    "model": "5531+PD4",
+    "software": "20043 or higher",
+    "identifier": "TOGS03",
+    "company": "Trimble Oil and Gas Services"
   },
   {
-    "device,model,software,identifier,company": "Budget Trucker,G3000,1824.190131.1,HOS001,Budget Trucker"
+    "device": "Budget Trucker",
+    "model": "G3000",
+    "software": "1824.190131.1",
+    "identifier": "HOS001",
+    "company": "Budget Trucker"
   },
   {
-    "device,model,software,identifier,company": "Matrack SmartELD for Android,MA3200,1.0 and above,A32V01,Matrack Inc."
+    "device": "Matrack SmartELD for Android",
+    "model": "MA3200",
+    "software": "1.0 and above",
+    "identifier": "A32V01",
+    "company": "Matrack Inc."
   },
   {
-    "device,model,software,identifier,company": "BELLFAM ELD,BRS,2.220.34 or higher,BRS114,Bellfam"
+    "device": "BELLFAM ELD",
+    "model": "BRS",
+    "software": "2.220.34 or higher",
+    "identifier": "BRS114",
+    "company": "Bellfam"
   },
   {
-    "device,model,software,identifier,company": "EZ DriverLog,BlueLink,4.4.9,WLI001,Eztrack GPS Solutions"
+    "device": "EZ DriverLog",
+    "model": "BlueLink",
+    "software": "4.4.9",
+    "identifier": "WLI001",
+    "company": "Eztrack GPS Solutions"
   },
   {
-    "device,model,software,identifier,company": "1701 NCX ELD,NCX1701,2.3.1,RFS6T7,National Carrier Exchange"
+    "device": "1701 NCX ELD",
+    "model": "NCX1701",
+    "software": "2.3.1",
+    "identifier": "RFS6T7",
+    "company": "National Carrier Exchange"
   },
   {
-    "device,model,software,identifier,company": "Titan GPS Logbook,TT6000 ELD iOS,1905.190710 and up,THOS01,Certified Tracking Solutions"
+    "device": "Titan GPS Logbook",
+    "model": "TT6000 ELD iOS",
+    "software": "1905.190710 and up",
+    "identifier": "THOS01",
+    "company": "Certified Tracking Solutions"
   },
   {
-    "device,model,software,identifier,company": "FOCUS ELD,IOS & GNX-6,1905.190710 & up,LM423X,Focus fleet and fuel management inc"
+    "device": "FOCUS ELD",
+    "model": "IOS & GNX-6",
+    "software": "1905.190710 & up",
+    "identifier": "LM423X",
+    "company": "Focus fleet and fuel management inc"
   },
   {
-    "device,model,software,identifier,company": "PRIMELD,PRS,2.0 or higher,PRS139,Primeld"
+    "device": "PRIMELD",
+    "model": "PRS",
+    "software": "2.0 or higher",
+    "identifier": "PRS139",
+    "company": "Primeld"
   },
   {
-    "device,model,software,identifier,company": "M2M ELD,M2M Geometris (Android),1.0.2022.201130 +,M2M018,AAMP Global (Formerly M2M In Motion)"
+    "device": "M2M ELD",
+    "model": "M2M Geometris (Android)",
+    "software": "1.0.2022.201130 +",
+    "identifier": "M2M018",
+    "company": "AAMP Global (Formerly M2M In Motion)"
   },
   {
-    "device,model,software,identifier,company": "ELD Fleet,iOS & Geometris,2116.210920 & up,ELDFLT,GPS Trackit"
+    "device": "ELD Fleet",
+    "model": "iOS & Geometris",
+    "software": "2116.210920 & up",
+    "identifier": "ELDFLT",
+    "company": "GPS Trackit"
   },
   {
-    "device,model,software,identifier,company": "ELD logbook ISPP,CTELD2,3.0.2116.210920,CTELD2,I.S.P.P. 9675868 Canada Inc."
+    "device": "ELD logbook ISPP",
+    "model": "CTELD2",
+    "software": "3.0.2116.210920",
+    "identifier": "CTELD2",
+    "company": "I.S.P.P. 9675868 Canada Inc."
   },
   {
-    "device,model,software,identifier,company": "Ready Fleet ELD,iOS and Geometris,1.0.1923.200113,RFELD1,Ready Wireless"
+    "device": "Ready Fleet ELD",
+    "model": "iOS and Geometris",
+    "software": "1.0.1923.200113",
+    "identifier": "RFELD1",
+    "company": "Ready Wireless"
   },
   {
-    "device,model,software,identifier,company": "ELD Fleet,Android & CalAmp Veosphere,3.0.2116.210920 & up,ELDFLT,GPS Trackit"
+    "device": "ELD Fleet",
+    "model": "Android & CalAmp Veosphere",
+    "software": "3.0.2116.210920 & up",
+    "identifier": "ELDFLT",
+    "company": "GPS Trackit"
   },
   {
-    "device,model,software,identifier,company": "Atlas,XEL-001,2020.201026 or above,XEL001,HOS-Reporter"
+    "device": "Atlas",
+    "model": "XEL-001",
+    "software": "2020.201026 or above",
+    "identifier": "XEL001",
+    "company": "HOS-Reporter"
   },
   {
-    "device,model,software,identifier,company": "XT ELD (formally called Haulynx ELD),HLX3,2.4,HLX001,\"Xpress Technologies, Inc.\""
+    "device": "XT ELD (formally called Haulynx ELD)",
+    "model": "HLX3",
+    "software": "2.4",
+    "identifier": "HLX001",
+    "company": "Xpress Technologies, Inc."
   },
   {
-    "device,model,software,identifier,company": "InTouch ELD - iOS,IOSiX,2116.210920 & up,ITELD1,InTouch"
+    "device": "InTouch ELD - iOS",
+    "model": "IOSiX",
+    "software": "2116.210920 & up",
+    "identifier": "ITELD1",
+    "company": "InTouch"
   },
   {
-    "device,model,software,identifier,company": "MasTrack ELD,MT-ELD,1.0.1921.191216,MAS001,Mastrack"
+    "device": "MasTrack ELD",
+    "model": "MT-ELD",
+    "software": "1.0.1921.191216",
+    "identifier": "MAS001",
+    "company": "Mastrack"
   },
   {
-    "device,model,software,identifier,company": "ONE PLUS ELD (n/k/a 1 PL Logs),ORS,higher than 2.25.5,ORS160,ONE PLUS ELD (n/k/a 1 PL LOGS)"
+    "device": "ONE PLUS ELD (n/k/a 1 PL Logs)",
+    "model": "ORS",
+    "software": "higher than 2.25.5",
+    "identifier": "ORS160",
+    "company": "ONE PLUS ELD (n/k/a 1 PL LOGS)"
   },
   {
-    "device,model,software,identifier,company": "SHAHAD ELD,SRS,2.0 or higher,SRS159,Stargate ELD Inc"
+    "device": "SHAHAD ELD",
+    "model": "SRS",
+    "software": "2.0 or higher",
+    "identifier": "SRS159",
+    "company": "Stargate ELD Inc"
   },
   {
-    "device,model,software,identifier,company": "CyntrX ELD Pro,Geometris and Android,3.0.2116.210920 & up,FlexCX,CyntrX"
+    "device": "CyntrX ELD Pro",
+    "model": "Geometris and Android",
+    "software": "3.0.2116.210920 & up",
+    "identifier": "FlexCX",
+    "company": "CyntrX"
   },
   {
-    "device,model,software,identifier,company": "ArionT ELD,AT5000,402 or Higher,AR1ONT,Arion Tech Inc."
+    "device": "ArionT ELD",
+    "model": "AT5000",
+    "software": "402 or Higher",
+    "identifier": "AR1ONT",
+    "company": "Arion Tech Inc."
   },
   {
-    "device,model,software,identifier,company": "E-Log Plus IOSI iOSver,ELP-iOS100i,1905.19071,ELP010,E-Log Plus"
+    "device": "E-Log Plus IOSI iOSver",
+    "model": "ELP-iOS100i",
+    "software": "1905.19071",
+    "identifier": "ELP010",
+    "company": "E-Log Plus"
   },
   {
-    "device,model,software,identifier,company": "HGRS ELD,HGR,2.220.402,HRS169,HGRS"
+    "device": "HGRS ELD",
+    "model": "HGR",
+    "software": "2.220.402",
+    "identifier": "HRS169",
+    "company": "HGRS"
   },
   {
-    "device,model,software,identifier,company": "NexTraq ELD iOS,1.0 and above,1.0.1905.190710,HOS001,NexTraq"
+    "device": "NexTraq ELD iOS",
+    "model": "1.0 and above",
+    "software": "1.0.1905.190710",
+    "identifier": "HOS001",
+    "company": "NexTraq"
   },
   {
-    "device,model,software,identifier,company": "SUPPORT ELD,SRS,2.200.489 or above,SRS234,Support ELD"
+    "device": "SUPPORT ELD",
+    "model": "SRS",
+    "software": "2.200.489 or above",
+    "identifier": "SRS234",
+    "company": "Support ELD"
   },
   {
-    "device,model,software,identifier,company": "KSK ELD,KSK1.0,android4.4&iOS3.4&up,KSKA01,\"KSK Group, Inc.\""
+    "device": "KSK ELD",
+    "model": "KSK1.0",
+    "software": "android4.4&iOS3.4&up",
+    "identifier": "KSKA01",
+    "company": "KSK Group, Inc."
   },
   {
-    "device,model,software,identifier,company": "ELD ELD,1020,1,ES2022,ONE PLUS ELD (n/k/a 1 PL LOGS)"
+    "device": "ELD ELD",
+    "model": "1020",
+    "software": "1",
+    "identifier": "ES2022",
+    "company": "ONE PLUS ELD (n/k/a 1 PL LOGS)"
   },
   {
-    "device,model,software,identifier,company": "POWERTRUCKS ELD,PRS,2.110.138,PRS211,Miran Support LLC"
+    "device": "POWERTRUCKS ELD",
+    "model": "PRS",
+    "software": "2.110.138",
+    "identifier": "PRS211",
+    "company": "Miran Support LLC"
   },
   {
-    "device,model,software,identifier,company": "FleetHunt ELD,FHELD2,Version 1 and above,FHELD2,Fleethunt Technologies"
+    "device": "FleetHunt ELD",
+    "model": "FHELD2",
+    "software": "Version 1 and above",
+    "identifier": "FHELD2",
+    "company": "Fleethunt Technologies"
   },
   {
-    "device,model,software,identifier,company": "GPS Insight ELD Flex (iOS),GPSI-5000,2116.21092,GPSI02,GPS Insight"
+    "device": "GPS Insight ELD Flex (iOS)",
+    "model": "GPSI-5000",
+    "software": "2116.21092",
+    "identifier": "GPSI02",
+    "company": "GPS Insight"
   },
   {
-    "device,model,software,identifier,company": "GPS Insight ELD Flex (Android),GPSI-5000,3.0.2116.210920,GPSI02,GPS Insight"
+    "device": "GPS Insight ELD Flex (Android)",
+    "model": "GPSI-5000",
+    "software": "3.0.2116.210920",
+    "identifier": "GPSI02",
+    "company": "GPS Insight"
   },
   {
-    "device,model,software,identifier,company": "NexTraq ELD Android,1.0 and above,1.0.1905.190710,HOS001,NexTraq"
+    "device": "NexTraq ELD Android",
+    "model": "1.0 and above",
+    "software": "1.0.1905.190710",
+    "identifier": "HOS001",
+    "company": "NexTraq"
   },
   {
-    "device,model,software,identifier,company": "TT ELD 1010,IOS-1010-WBG,4.4.7 and higher,TTAH48,TT ELD Inc"
+    "device": "TT ELD 1010",
+    "model": "IOS-1010-WBG",
+    "software": "4.4.7 and higher",
+    "identifier": "TTAH48",
+    "company": "TT ELD Inc"
   },
   {
-    "device,model,software,identifier,company": "GOLDEN ELD,GRS,2.50.15 or above,GRS199,GOLDEN ELD"
+    "device": "GOLDEN ELD",
+    "model": "GRS",
+    "software": "2.50.15 or above",
+    "identifier": "GRS199",
+    "company": "GOLDEN ELD"
   },
   {
-    "device,model,software,identifier,company": "TrackEnsure ELD,PT30,3.01.47 and higher,TE0101,TrackEnsure Incorporated"
+    "device": "TrackEnsure ELD",
+    "model": "PT30",
+    "software": "3.01.47 and higher",
+    "identifier": "TE0101",
+    "company": "TrackEnsure Incorporated"
   },
   {
-    "device,model,software,identifier,company": "Vector ELD Android,PT30,1.0.01,VCTR10,Vector ELD"
+    "device": "Vector ELD Android",
+    "model": "PT30",
+    "software": "1.0.01",
+    "identifier": "VCTR10",
+    "company": "Vector ELD"
   },
   {
-    "device,model,software,identifier,company": "Orion ELD (Android Version),PT30,1.0.01,STAR01,Orion ELD"
+    "device": "Orion ELD (Android Version)",
+    "model": "PT30",
+    "software": "1.0.01",
+    "identifier": "STAR01",
+    "company": "Orion ELD"
   },
   {
-    "device,model,software,identifier,company": "Sprint ELD Android,PT30,1.0.01,SPR1NT,Sprint ELD"
+    "device": "Sprint ELD Android",
+    "model": "PT30",
+    "software": "1.0.01",
+    "identifier": "SPR1NT",
+    "company": "Sprint ELD"
   },
   {
-    "device,model,software,identifier,company": "Orion ELD (iOS Version),PT30,1.01.01,STAR01,Orion ELD"
+    "device": "Orion ELD (iOS Version)",
+    "model": "PT30",
+    "software": "1.01.01",
+    "identifier": "STAR01",
+    "company": "Orion ELD"
   },
   {
-    "device,model,software,identifier,company": "TrackEnsure ELD,PT30,3.0.59 or higher,TE0101,TrackEnsure Incorporated"
+    "device": "TrackEnsure ELD",
+    "model": "PT30",
+    "software": "3.0.59 or higher",
+    "identifier": "TE0101",
+    "company": "TrackEnsure Incorporated"
   },
   {
-    "device,model,software,identifier,company": "TRUCKFORD ELD,TRS,2.0 or higher,TRS263,Truckford ELD"
+    "device": "TRUCKFORD ELD",
+    "model": "TRS",
+    "software": "2.0 or higher",
+    "identifier": "TRS263",
+    "company": "Truckford ELD"
   },
   {
-    "device,model,software,identifier,company": "AirELD,Android & Xirgo 6300 Series,Version 1+,ARELD1,Aireld Technologies"
+    "device": "AirELD",
+    "model": "Android & Xirgo 6300 Series",
+    "software": "Version 1+",
+    "identifier": "ARELD1",
+    "company": "Aireld Technologies"
   },
   {
-    "device,model,software,identifier,company": "CLD,0.1,0.0.62,eldcld,Consolidated Bulk Carriers Corp"
+    "device": "CLD",
+    "model": "0.1",
+    "software": "0.0.62",
+    "identifier": "eldcld",
+    "company": "Consolidated Bulk Carriers Corp"
   },
   {
-    "device,model,software,identifier,company": "TT ELD 30,PT30,4.4.7 and higher,TTAH47,TT ELD Inc"
+    "device": "TT ELD 30",
+    "model": "PT30",
+    "software": "4.4.7 and higher",
+    "identifier": "TTAH47",
+    "company": "TT ELD Inc"
   },
   {
-    "device,model,software,identifier,company": "ROBINHOOD ELD,R-HOOD,2.0.0 or above,RHD481,ROBINHOOD ELD"
+    "device": "ROBINHOOD ELD",
+    "model": "R-HOOD",
+    "software": "2.0.0 or above",
+    "identifier": "RHD481",
+    "company": "ROBINHOOD ELD"
   },
   {
-    "device,model,software,identifier,company": "11,22,33,123456,\"SOAR Solutions, Inc.\""
+    "device": "11",
+    "model": "22",
+    "software": "33",
+    "identifier": "123456",
+    "company": "SOAR Solutions, Inc."
   },
   {
-    "device,model,software,identifier,company": "11,22,33,123456,\"SOAR Solutions, Inc.\""
+    "device": "11",
+    "model": "22",
+    "software": "33",
+    "identifier": "123456",
+    "company": "SOAR Solutions, Inc."
   },
   {
-    "device,model,software,identifier,company": "Ontime Logs iosix,OTL101,1.2.6 and higher,24b11f,ONTIME LOGS INC"
+    "device": "Ontime Logs iosix",
+    "model": "OTL101",
+    "software": "1.2.6 and higher",
+    "identifier": "24b11f",
+    "company": "ONTIME LOGS INC"
   },
   {
-    "device,model,software,identifier,company": "2BRO ELD,2BRO002,54.34.77,2BRELD,TWO BRO SECURITY & IT SOLUTIONS"
+    "device": "2BRO ELD",
+    "model": "2BRO002",
+    "software": "54.34.77",
+    "identifier": "2BRELD",
+    "company": "TWO BRO SECURITY & IT SOLUTIONS"
   },
   {
-    "device,model,software,identifier,company": "MYWAY ELD,M-7000,2.86.31 or later,MWY785,mywayeld"
+    "device": "MYWAY ELD",
+    "model": "M-7000",
+    "software": "2.86.31 or later",
+    "identifier": "MWY785",
+    "company": "mywayeld"
   },
   {
-    "device,model,software,identifier,company": "1-Nov,22,33,123456,\"SOAR Solutions, Inc.\""
+    "device": "1-Nov",
+    "model": "22",
+    "software": "33",
+    "identifier": "123456",
+    "company": "SOAR Solutions, Inc."
   },
   {
-    "device,model,software,identifier,company": "Irina ELD,EL350,2.22-06 and later,SEL983,Tenor ELD LLC"
+    "device": "Irina ELD",
+    "model": "EL350",
+    "software": "2.22-06 and later",
+    "identifier": "SEL983",
+    "company": "Tenor ELD LLC"
   },
   {
-    "device,model,software,identifier,company": "11,22,33,123456,\"SOAR Solutions, Inc.\""
+    "device": "11",
+    "model": "22",
+    "software": "33",
+    "identifier": "123456",
+    "company": "SOAR Solutions, Inc."
   },
   {
-    "device,model,software,identifier,company": "TeraTrackingELD,GDELD1000,1.0.0 or newer,T3RATR,Tera Tracking LLC"
+    "device": "TeraTrackingELD",
+    "model": "GDELD1000",
+    "software": "1.0.0 or newer",
+    "identifier": "T3RATR",
+    "company": "Tera Tracking LLC"
   },
   {
-    "device,model,software,identifier,company": "STATE ELOGS 2,PT-30,1.1.1 or higher,STE384,STATE ELOG LLC"
+    "device": "STATE ELOGS 2",
+    "model": "PT-30",
+    "software": "1.1.1 or higher",
+    "identifier": "STE384",
+    "company": "STATE ELOG LLC"
   },
   {
-    "device,model,software,identifier,company": "LorryTM ELD,LTM-TRK-001,187110520,87-001,Lorry Time"
+    "device": "LorryTM ELD",
+    "model": "LTM-TRK-001",
+    "software": "187110520",
+    "identifier": "87-001",
+    "company": "Lorry Time"
   },
   {
-    "device,model,software,identifier,company": "PROELD,WP 01004,3.3 or higher,WP0215,Waypoint Solutions LLC"
+    "device": "PROELD",
+    "model": "WP 01004",
+    "software": "3.3 or higher",
+    "identifier": "WP0215",
+    "company": "Waypoint Solutions LLC"
   },
   {
-    "device,model,software,identifier,company": "ELDX Pro,ELDXP,2.6 and above,ELDXPR,\"Gorilla Fleet Safety, LLC\""
+    "device": "ELDX Pro",
+    "model": "ELDXP",
+    "software": "2.6 and above",
+    "identifier": "ELDXPR",
+    "company": "Gorilla Fleet Safety, LLC"
   },
   {
-    "device,model,software,identifier,company": "Club ELD / iOS,PT30,1.01.01,01CLUB,Club ELD"
+    "device": "Club ELD / iOS",
+    "model": "PT30",
+    "software": "1.01.01",
+    "identifier": "01CLUB",
+    "company": "Club ELD"
   },
   {
-    "device,model,software,identifier,company": "SAFERLOGS,PT30,1.0.0,3K7R8W,DENDRA INC"
+    "device": "SAFERLOGS",
+    "model": "PT30",
+    "software": "1.0.0",
+    "identifier": "3K7R8W",
+    "company": "DENDRA INC"
   },
   {
-    "device,model,software,identifier,company": "Alert Gps Inc. ELD,Alert ELD,1.0.28 and above,ALERT1,Alert Gps Inc"
+    "device": "Alert Gps Inc. ELD",
+    "model": "Alert ELD",
+    "software": "1.0.28 and above",
+    "identifier": "ALERT1",
+    "company": "Alert Gps Inc"
   },
   {
-    "device,model,software,identifier,company": "E-LOG,1403,17081801,ELOG01,RM2J inc."
+    "device": "E-LOG",
+    "model": "1403",
+    "software": "17081801",
+    "identifier": "ELOG01",
+    "company": "RM2J inc."
   },
   {
-    "device,model,software,identifier,company": "Linxup ELD,AGLX01,1.4.72 or higher,AGLX01,Linxup"
+    "device": "Linxup ELD",
+    "model": "AGLX01",
+    "software": "1.4.72 or higher",
+    "identifier": "AGLX01",
+    "company": "Linxup"
   },
   {
-    "device,model,software,identifier,company": "PeopleNet g3 - eDriver Logs ELD (for WinCE),g3x002,.19xxx or higher,g3x002,PeopleNet"
+    "device": "PeopleNet g3 - eDriver Logs ELD (for WinCE)",
+    "model": "g3x002",
+    "software": ".19xxx or higher",
+    "identifier": "g3x002",
+    "company": "PeopleNet"
   },
   {
-    "device,model,software,identifier,company": "Ez ELD Tracking Management System,EZELD4230,0.0.1,EZTELD,Eztrack GPS Solutions"
+    "device": "Ez ELD Tracking Management System",
+    "model": "EZELD4230",
+    "software": "0.0.1",
+    "identifier": "EZTELD",
+    "company": "Eztrack GPS Solutions"
   },
   {
-    "device,model,software,identifier,company": "Dumax ELD,AT3646,1.1,AT-000,DUMAX GPS"
+    "device": "Dumax ELD",
+    "model": "AT3646",
+    "software": "1.1",
+    "identifier": "AT-000",
+    "company": "DUMAX GPS"
   },
   {
-    "device,model,software,identifier,company": "Uptake ELD,UP001,1.1 or above,UPELD1,\"Uptake Technologies, Inc\""
+    "device": "Uptake ELD",
+    "model": "UP001",
+    "software": "1.1 or above",
+    "identifier": "UPELD1",
+    "company": "Uptake Technologies, Inc"
   },
   {
-    "device,model,software,identifier,company": "GFI eLogs,Calamp 4230 and Calamp 3030,1919.191121.1,GFI001,GFI Systems Inc."
+    "device": "GFI eLogs",
+    "model": "Calamp 4230 and Calamp 3030",
+    "software": "1919.191121.1",
+    "identifier": "GFI001",
+    "company": "GFI Systems Inc."
   },
   {
-    "device,model,software,identifier,company": "Trimble FieldMaster Logs,FML001 (TVG 670 & TDI 600),v3.0 or higher,FML001,Trimble"
+    "device": "Trimble FieldMaster Logs",
+    "model": "FML001 (TVG 670 & TDI 600)",
+    "software": "v3.0 or higher",
+    "identifier": "FML001",
+    "company": "Trimble"
   },
   {
-    "device,model,software,identifier,company": "Descartes Telematics - G Tablet,DSG ELD TT GO,18.05 or higher,DSGGT1,The Descartes Systems Group Inc"
+    "device": "Descartes Telematics - G Tablet",
+    "model": "DSG ELD TT GO",
+    "software": "18.05 or higher",
+    "identifier": "DSGGT1",
+    "company": "The Descartes Systems Group Inc"
   },
   {
-    "device,model,software,identifier,company": "OnCommand(R) Connection Electronic Driver Log,XT6360 � AT&T 3G,1.1 and higher,OCC001,\"Navistar, Inc.\""
+    "device": "OnCommand(R) Connection Electronic Driver Log",
+    "model": "XT6360 – AT&T 3G",
+    "software": "1.1 and higher",
+    "identifier": "OCC001",
+    "company": "Navistar, Inc."
   },
   {
-    "device,model,software,identifier,company": "AAT HOS,1810,V1.4.1810,AXHOS1,\"Twent&Two Entertainment, LLC\""
+    "device": "AAT HOS",
+    "model": "1810",
+    "software": "V1.4.1810",
+    "identifier": "AXHOS1",
+    "company": "Twent&Two Entertainment, LLC"
   },
   {
-    "device,model,software,identifier,company": "MapAnything ELD Lite,com.mapanything.eldlite,1.0.1625.6584,HOS001,MapAnything ELD Lite"
+    "device": "MapAnything ELD Lite",
+    "model": "com.mapanything.eldlite",
+    "software": "1.0.1625.6584",
+    "identifier": "HOS001",
+    "company": "MapAnything ELD Lite"
   },
   {
-    "device,model,software,identifier,company": "Geometris with Android,#REF!,1.0.1905.190529,G4HHOS,G4H LLC"
+    "device": "Geometris with Android",
+    "model": "#REF!",
+    "software": "1.0.1905.190529",
+    "identifier": "G4HHOS",
+    "company": "G4H LLC"
   },
   {
-    "device,model,software,identifier,company": "CTE-LOG ELD,CRS,2.87.0 or up.,CRS102,CTE LOG ELD LLC"
+    "device": "CTE-LOG ELD",
+    "model": "CRS",
+    "software": "2.87.0 or up.",
+    "identifier": "CRS102",
+    "company": "CTE LOG ELD LLC"
   },
   {
-    "device,model,software,identifier,company": "e-Track Certified,ATS001,1.1.0.0 or above,ATS001,ATS Fleet Management Solutions"
+    "device": "e-Track Certified",
+    "model": "ATS001",
+    "software": "1.1.0.0 or above",
+    "identifier": "ATS001",
+    "company": "ATS Fleet Management Solutions"
   },
   {
-    "device,model,software,identifier,company": "TH HOS247,THOS247,2.0 or higher,HOS247,\"Trucking Hub, LLC\""
+    "device": "TH HOS247",
+    "model": "THOS247",
+    "software": "2.0 or higher",
+    "identifier": "HOS247",
+    "company": "Trucking Hub, LLC"
   },
   {
-    "device,model,software,identifier,company": "CloudELD,SmartTab,1.0.00,ETSELD,LiRCTek Inc"
+    "device": "CloudELD",
+    "model": "SmartTab",
+    "software": "1.0.00",
+    "identifier": "ETSELD",
+    "company": "LiRCTek Inc"
   },
   {
-    "device,model,software,identifier,company": "SwissLog Lite,G3000,3.0.2116.210920,IIMP30,IIMSWISS CORP."
+    "device": "SwissLog Lite",
+    "model": "G3000",
+    "software": "3.0.2116.210920",
+    "identifier": "IIMP30",
+    "company": "IIMSWISS CORP."
   },
   {
-    "device,model,software,identifier,company": "Datasmart ELD,DSTTG-1710,3.0.2116.210920,DSE001,Datasmart ELD"
+    "device": "Datasmart ELD",
+    "model": "DSTTG-1710",
+    "software": "3.0.2116.210920",
+    "identifier": "DSE001",
+    "company": "Datasmart ELD"
   },
   {
-    "device,model,software,identifier,company": "ELD Fleet,iOS & IOSiX,2116.210920 & up,ELDFLT,GPS Trackit"
+    "device": "ELD Fleet",
+    "model": "iOS & IOSiX",
+    "software": "2116.210920 & up",
+    "identifier": "ELDFLT",
+    "company": "GPS Trackit"
   },
   {
-    "device,model,software,identifier,company": "SynodicELD,SYNELD-V010420,v01.01.0420,SY1076,Synodic Inc."
+    "device": "SynodicELD",
+    "model": "SYNELD-V010420",
+    "software": "v01.01.0420",
+    "identifier": "SY1076",
+    "company": "Synodic Inc."
   },
   {
-    "device,model,software,identifier,company": "Ready Fleet ELD,Android and Geometris,1.0.1923.200113,RFELD1,Ready Wireless"
+    "device": "Ready Fleet ELD",
+    "model": "Android and Geometris",
+    "software": "1.0.1923.200113",
+    "identifier": "RFELD1",
+    "company": "Ready Wireless"
   },
   {
-    "device,model,software,identifier,company": "Ready Fleet ELD,Android and Calamp 3640,1.0.1923.200113,RFELD1,Ready Wireless"
+    "device": "Ready Fleet ELD",
+    "model": "Android and Calamp 3640",
+    "software": "1.0.1923.200113",
+    "identifier": "RFELD1",
+    "company": "Ready Wireless"
   },
   {
-    "device,model,software,identifier,company": "InTouch ELD - Android,CalAmp 3640,3.0.2116.210920 & up,ITELD1,InTouch"
+    "device": "InTouch ELD - Android",
+    "model": "CalAmp 3640",
+    "software": "3.0.2116.210920 & up",
+    "identifier": "ITELD1",
+    "company": "InTouch"
   },
   {
-    "device,model,software,identifier,company": "Log n Drive (Android & Pacific Track PT30),Pacific Track PT30,3.0.2116.210920,CSE001,Computer Software Engineers"
+    "device": "Log n Drive (Android & Pacific Track PT30)",
+    "model": "Pacific Track PT30",
+    "software": "3.0.2116.210920",
+    "identifier": "CSE001",
+    "company": "Computer Software Engineers"
   },
   {
-    "device,model,software,identifier,company": "CyntrX ELD Pro,Pacific Track and Android,3.0.2116.210920 & up,FlexCX,CyntrX"
+    "device": "CyntrX ELD Pro",
+    "model": "Pacific Track and Android",
+    "software": "3.0.2116.210920 & up",
+    "identifier": "FlexCX",
+    "company": "CyntrX"
   },
   {
-    "device,model,software,identifier,company": "Nationwide ELD,NWTELDV1.1,2.0.0,NWT001,Nationwide Technologies Inc"
+    "device": "Nationwide ELD",
+    "model": "NWTELDV1.1",
+    "software": "2.0.0",
+    "identifier": "NWT001",
+    "company": "Nationwide Technologies Inc"
   },
   {
-    "device,model,software,identifier,company": "Omnitracs Mobile Computing Platform,50,CA1399R or Later,MCP050,\"Omnitracs, LLC\""
+    "device": "Omnitracs Mobile Computing Platform",
+    "model": "50",
+    "software": "CA1399R or Later",
+    "identifier": "MCP050",
+    "company": "Omnitracs, LLC"
   },
   {
-    "device,model,software,identifier,company": "E-Log Plus iOSI,ELP-iOSI100,1.0.1905.190710,ELP010,E-Log Plus"
+    "device": "E-Log Plus iOSI",
+    "model": "ELP-iOSI100",
+    "software": "1.0.1905.190710",
+    "identifier": "ELP010",
+    "company": "E-Log Plus"
   },
   {
-    "device,model,software,identifier,company": "E-Log Plus iOS,ELPiOS,1905.19071,ELP010,E-Log Plus"
+    "device": "E-Log Plus iOS",
+    "model": "ELPiOS",
+    "software": "1905.19071",
+    "identifier": "ELP010",
+    "company": "E-Log Plus"
   },
   {
-    "device,model,software,identifier,company": "XELD,GSIPTH,3.7.0 and higher,AT3103,XELD"
+    "device": "XELD",
+    "model": "GSIPTH",
+    "software": "3.7.0 and higher",
+    "identifier": "AT3103",
+    "company": "XELD"
   },
   {
-    "device,model,software,identifier,company": "TheTMS ELD Product Solution,1.118,1.111,60215,THETMS Inc"
+    "device": "TheTMS ELD Product Solution",
+    "model": "1.118",
+    "software": "1.111",
+    "identifier": "60215",
+    "company": "THETMS Inc"
   },
   {
-    "device,model,software,identifier,company": "HERO ELD,HRS,2.20 or up,HRS205,HERO ELD INC"
+    "device": "HERO ELD",
+    "model": "HRS",
+    "software": "2.20 or up",
+    "identifier": "HRS205",
+    "company": "HERO ELD INC"
   },
   {
-    "device,model,software,identifier,company": "EPG Connect,EPG ELD 1,1.2.2,EPGELD,EPG Solutions"
+    "device": "EPG Connect",
+    "model": "EPG ELD 1",
+    "software": "1.2.2",
+    "identifier": "EPGELD",
+    "company": "EPG Solutions"
   },
   {
-    "device,model,software,identifier,company": "Trak iT ELD,Trak iT ELD,2.1 or higher,TRAKIT,Trak iT Wireless Inc"
+    "device": "Trak iT ELD",
+    "model": "Trak iT ELD",
+    "software": "2.1 or higher",
+    "identifier": "TRAKIT",
+    "company": "Trak iT Wireless Inc"
   },
   {
-    "device,model,software,identifier,company": "TRUCKSTAFF ELD,TRKSF,2.22.01 and later,TRS227,Truckstaff ELD"
+    "device": "TRUCKSTAFF ELD",
+    "model": "TRKSF",
+    "software": "2.22.01 and later",
+    "identifier": "TRS227",
+    "company": "Truckstaff ELD"
   },
   {
-    "device,model,software,identifier,company": "Linxup VT ELD,iOS & Geometris 87/88,2120.211209 & up,LXVT01,Linxup"
+    "device": "Linxup VT ELD",
+    "model": "iOS & Geometris 87/88",
+    "software": "2120.211209 & up",
+    "identifier": "LXVT01",
+    "company": "Linxup"
   },
   {
-    "device,model,software,identifier,company": "LB Technologies FleetTrack HOS,LBTFTH,1.17.1 and Above,FTHOS1,\"Gorilla Fleet Safety, LLC\""
+    "device": "LB Technologies FleetTrack HOS",
+    "model": "LBTFTH",
+    "software": "1.17.1 and Above",
+    "identifier": "FTHOS1",
+    "company": "Gorilla Fleet Safety, LLC"
   },
   {
-    "device,model,software,identifier,company": "ACTION ELD,ACT,2.18.1 and higher,ACT282,ACTION ELD"
+    "device": "ACTION ELD",
+    "model": "ACT",
+    "software": "2.18.1 and higher",
+    "identifier": "ACT282",
+    "company": "ACTION ELD"
   },
   {
-    "device,model,software,identifier,company": "Transmission,Transmission 1.0,1,TMSN01,\"Transmission, LLC\""
+    "device": "Transmission",
+    "model": "Transmission 1.0",
+    "software": "1",
+    "identifier": "TMSN01",
+    "company": "Transmission, LLC"
   },
   {
-    "device,model,software,identifier,company": "Phantom ELD / iOS,PT30,1.01.01,PHNT0M,Phantom ELD"
+    "device": "Phantom ELD / iOS",
+    "model": "PT30",
+    "software": "1.01.01",
+    "identifier": "PHNT0M",
+    "company": "Phantom ELD"
   },
   {
-    "device,model,software,identifier,company": "Speed ELD,SPE 1,v1.0 and higher,SP33D3,Speed ELD"
+    "device": "Speed ELD",
+    "model": "SPE 1",
+    "software": "v1.0 and higher",
+    "identifier": "SP33D3",
+    "company": "Speed ELD"
   },
   {
-    "device,model,software,identifier,company": "Air ELD,iOS & Xirgo 6300 Series,Version 1+,ARELD2,Aireld Technologies"
+    "device": "Air ELD",
+    "model": "iOS & Xirgo 6300 Series",
+    "software": "Version 1+",
+    "identifier": "ARELD2",
+    "company": "Aireld Technologies"
   },
   {
-    "device,model,software,identifier,company": "AirELD,iOS & PT30,Version 1+,ARELD4,Aireld Technologies"
+    "device": "AirELD",
+    "model": "iOS & PT30",
+    "software": "Version 1+",
+    "identifier": "ARELD4",
+    "company": "Aireld Technologies"
   },
   {
-    "device,model,software,identifier,company": "Light and Travel ELD,LNTRA,2.19.08 and later,LNT780,LIGHT AND TRAVEL LLC"
+    "device": "Light and Travel ELD",
+    "model": "LNTRA",
+    "software": "2.19.08 and later",
+    "identifier": "LNT780",
+    "company": "LIGHT AND TRAVEL LLC"
   },
   {
-    "device,model,software,identifier,company": "EVO ELD 1,EVO 1,1.0.0,G711H2,Ev ELD Inc."
+    "device": "EVO ELD 1",
+    "model": "EVO 1",
+    "software": "1.0.0",
+    "identifier": "G711H2",
+    "company": "Ev ELD Inc."
   },
   {
-    "device,model,software,identifier,company": "Hours Of Service,Android & PT40,3.0.2116.210920,HOS002,\"Azuga, Inc.\""
+    "device": "Hours Of Service",
+    "model": "Android & PT40",
+    "software": "3.0.2116.210920",
+    "identifier": "HOS002",
+    "company": "Azuga, Inc."
   },
   {
-    "device,model,software,identifier,company": "SR ELD,SR-E,2.110.0 and up,SRE288,SR ELD LLC"
+    "device": "SR ELD",
+    "model": "SR-E",
+    "software": "2.110.0 and up",
+    "identifier": "SRE288",
+    "company": "SR ELD LLC"
   },
   {
-    "device,model,software,identifier,company": "WALKER ELD,WAL-R,2.23-05 or higher,WLK790,Walker ELD System INC"
+    "device": "WALKER ELD",
+    "model": "WAL-R",
+    "software": "2.23-05 or higher",
+    "identifier": "WLK790",
+    "company": "Walker ELD System INC"
   },
   {
-    "device,model,software,identifier,company": "GOLDEN ELD 2.0,GRS,2.55 or above,GRS200,GOLDEN ELD"
+    "device": "GOLDEN ELD 2.0",
+    "model": "GRS",
+    "software": "2.55 or above",
+    "identifier": "GRS200",
+    "company": "GOLDEN ELD"
   },
   {
-    "device,model,software,identifier,company": "E-Logbook - JBus,Xirgo - XT6376A,Version6.2 or Higher,XT637A,I-Soft Global Software Solutions"
+    "device": "E-Logbook - JBus",
+    "model": "Xirgo - XT6376A",
+    "software": "Version6.2 or Higher",
+    "identifier": "XT637A",
+    "company": "I-Soft Global Software Solutions"
   },
   {
-    "device,model,software,identifier,company": "ZeroMaxELD,ZEROMAXELD1,1.0.0 or higher,ZROMX1,Zeromax ELD"
+    "device": "ZeroMaxELD",
+    "model": "ZEROMAXELD1",
+    "software": "1.0.0 or higher",
+    "identifier": "ZROMX1",
+    "company": "Zeromax ELD"
   },
   {
-    "device,model,software,identifier,company": "ELD365 ELOG,ELD365,81.80.14 or higher,ELD365,ELD365"
+    "device": "ELD365 ELOG",
+    "model": "ELD365",
+    "software": "81.80.14 or higher",
+    "identifier": "ELD365",
+    "company": "ELD365"
   },
   {
-    "device,model,software,identifier,company": "Counting Trucks ELD,1,1,CTELD1,Counting Trucks"
+    "device": "Counting Trucks ELD",
+    "model": "1",
+    "software": "1",
+    "identifier": "CTELD1",
+    "company": "Counting Trucks"
   },
   {
-    "device,model,software,identifier,company": "LorryTM ELD,LTM-TRK-001,187110520,87-001,Lorry Time"
+    "device": "LorryTM ELD",
+    "model": "LTM-TRK-001",
+    "software": "187110520",
+    "identifier": "87-001",
+    "company": "Lorry Time"
   },
   {
-    "device,model,software,identifier,company": "TURTLE ELD,TMNT,2.98.09 or higher,TRT817,Turtle Eld LLC"
+    "device": "TURTLE ELD",
+    "model": "TMNT",
+    "software": "2.98.09 or higher",
+    "identifier": "TRT817",
+    "company": "Turtle Eld LLC"
   },
   {
-    "device,model,software,identifier,company": "DSGELOGS,DSGELOGS1,1.0.0 or higher,DSGEL1,DSG TRACKING LLC"
+    "device": "DSGELOGS",
+    "model": "DSGELOGS1",
+    "software": "1.0.0 or higher",
+    "identifier": "DSGEL1",
+    "company": "DSG TRACKING LLC"
   },
   {
-    "device,model,software,identifier,company": "Sparkle ELD,PT40SIM,3.6.0 and higher,SPARK6,Spark Technologies Inc."
+    "device": "Sparkle ELD",
+    "model": "PT40SIM",
+    "software": "3.6.0 and higher",
+    "identifier": "SPARK6",
+    "company": "Spark Technologies Inc."
   },
   {
-    "device,model,software,identifier,company": "Fleetwatcher E-Logs,GS4230,1.0.1,GS4230,Earthwave Technologies"
+    "device": "Fleetwatcher E-Logs",
+    "model": "GS4230",
+    "software": "1.0.1",
+    "identifier": "GS4230",
+    "company": "Earthwave Technologies"
   },
   {
-    "device,model,software,identifier,company": "ELD-2000,ELD-2000,10.0.4A or higher,GPSI01,GPS Insight"
+    "device": "ELD-2000",
+    "model": "ELD-2000",
+    "software": "10.0.4A or higher",
+    "identifier": "GPSI01",
+    "company": "GPS Insight"
   },
   {
-    "device,model,software,identifier,company": "StreetEagle ELD with SE Compliance Tablet,ELDCOM,1.1.0.0 or above,ELDCOM,\"InSight Mobile Data, Inc.\""
+    "device": "StreetEagle ELD with SE Compliance Tablet",
+    "model": "ELDCOM",
+    "software": "1.1.0.0 or above",
+    "identifier": "ELDCOM",
+    "company": "InSight Mobile Data, Inc."
   },
   {
-    "device,model,software,identifier,company": "FleetConnect,FC-SQ-BT-ELD-001,1,FCSQ01,Car Delivery Network Inc"
+    "device": "FleetConnect",
+    "model": "FC-SQ-BT-ELD-001",
+    "software": "1",
+    "identifier": "FCSQ01",
+    "company": "Car Delivery Network Inc"
   },
   {
-    "device,model,software,identifier,company": "J. J. Keller ELD � Android Compliance Tablet 2.5,25C,Version 3 and higher,25C003,\"J. J. Keller & Associates, Inc.\""
+    "device": "J. J. Keller ELD – Android Compliance Tablet 2.5",
+    "model": "25C",
+    "software": "Version 3 and higher",
+    "identifier": "25C003",
+    "company": "J. J. Keller & Associates, Inc."
   },
   {
-    "device,model,software,identifier,company": "TSO INCABIN PLUS,TSO100,2.0 or higher,TSO100,TSO MOBILE by Tracking Solutions Corp"
+    "device": "TSO INCABIN PLUS",
+    "model": "TSO100",
+    "software": "2.0 or higher",
+    "identifier": "TSO100",
+    "company": "TSO MOBILE by Tracking Solutions Corp"
   },
   {
-    "device,model,software,identifier,company": "V-Series with iOn Hours,#REF!,1.0.1625.6584,HOS001,CalAmp Inc"
+    "device": "V-Series with iOn Hours",
+    "model": "#REF!",
+    "software": "1.0.1625.6584",
+    "identifier": "HOS001",
+    "company": "CalAmp Inc"
   },
   {
-    "device,model,software,identifier,company": "Trakopolis ELD,3604,1.3.37.1,TRK001,Trakopolis"
+    "device": "Trakopolis ELD",
+    "model": "3604",
+    "software": "1.3.37.1",
+    "identifier": "TRK001",
+    "company": "Trakopolis"
   },
   {
-    "device,model,software,identifier,company": "GFI eLogs,Android Calamp 4230 and Calamp 3030,1.0.1919.191121,GFI002,GFI Systems Inc."
+    "device": "GFI eLogs",
+    "model": "Android Calamp 4230 and Calamp 3030",
+    "software": "1.0.1919.191121",
+    "identifier": "GFI002",
+    "company": "GFI Systems Inc."
   },
   {
-    "device,model,software,identifier,company": "Descartes Telematics - Tablet,DSG ELD TT 4200,17.11 or higher,DSGTT1,The Descartes Systems Group Inc"
+    "device": "Descartes Telematics - Tablet",
+    "model": "DSG ELD TT 4200",
+    "software": "17.11 or higher",
+    "identifier": "DSGTT1",
+    "company": "The Descartes Systems Group Inc"
   },
   {
-    "device,model,software,identifier,company": "Trucker Path ELD,iOS VT-001,2900,TPATHI,Trucker Path"
+    "device": "Trucker Path ELD",
+    "model": "iOS VT-001",
+    "software": "2900",
+    "identifier": "TPATHI",
+    "company": "Trucker Path"
   },
   {
-    "device,model,software,identifier,company": "MapAnything ELD Lite,MapAnything ELD Lite,1.0.1625.6584,HOS001,MapAnything ELD Lite"
+    "device": "MapAnything ELD Lite",
+    "model": "MapAnything ELD Lite",
+    "software": "1.0.1625.6584",
+    "identifier": "HOS001",
+    "company": "MapAnything ELD Lite"
   },
   {
-    "device,model,software,identifier,company": "Haulynx 2.0 (XT ELD),M2,2,HAUL02,\"Xpress Technologies, Inc.\""
+    "device": "Haulynx 2.0 (XT ELD)",
+    "model": "M2",
+    "software": "2",
+    "identifier": "HAUL02",
+    "company": "Xpress Technologies, Inc."
   },
   {
-    "device,model,software,identifier,company": "Fleet-Tec ELD,FT-ANDROID-GEOMETRIS,1.0.1919 and up,FTHOS1,Fleet-Tec Solutions Inc"
+    "device": "Fleet-Tec ELD",
+    "model": "FT-ANDROID-GEOMETRIS",
+    "software": "1.0.1919 and up",
+    "identifier": "FTHOS1",
+    "company": "Fleet-Tec Solutions Inc"
   },
   {
-    "device,model,software,identifier,company": "AIKS ELOG BL,BLE 4.1,3.9.6 or Higher,WLI001,AikSphere Technologies Inc"
+    "device": "AIKS ELOG BL",
+    "model": "BLE 4.1",
+    "software": "3.9.6 or Higher",
+    "identifier": "WLI001",
+    "company": "AikSphere Technologies Inc"
   },
   {
-    "device,model,software,identifier,company": "FleetLink ELD,FleetLink-ELD-GMS,1.0.1816 and up,FLELD1,Fleetmind Solutions"
+    "device": "FleetLink ELD",
+    "model": "FleetLink-ELD-GMS",
+    "software": "1.0.1816 and up",
+    "identifier": "FLELD1",
+    "company": "Fleetmind Solutions"
   },
   {
-    "device,model,software,identifier,company": "Budget Trucker,G3000,1.0.1625.6584,HOS001,Budget Trucker"
+    "device": "Budget Trucker",
+    "model": "G3000",
+    "software": "1.0.1625.6584",
+    "identifier": "HOS001",
+    "company": "Budget Trucker"
   },
   {
-    "device,model,software,identifier,company": "HawkEye ELD BT3647,BT3647,V2.0.0,BT3647,Hawk Eye Log Global Technology Ltd"
+    "device": "HawkEye ELD BT3647",
+    "model": "BT3647",
+    "software": "V2.0.0",
+    "identifier": "BT3647",
+    "company": "Hawk Eye Log Global Technology Ltd"
   },
   {
-    "device,model,software,identifier,company": "Matrack SmartELD for Android,MA3400,1.0 and above,A34V01,Matrack Inc."
+    "device": "Matrack SmartELD for Android",
+    "model": "MA3400",
+    "software": "1.0 and above",
+    "identifier": "A34V01",
+    "company": "Matrack Inc."
   },
   {
-    "device,model,software,identifier,company": "Matrack SmartELD for iOS,MA3400,1.0 and above,I34V01,Matrack Inc."
+    "device": "Matrack SmartELD for iOS",
+    "model": "MA3400",
+    "software": "1.0 and above",
+    "identifier": "I34V01",
+    "company": "Matrack Inc."
   },
   {
-    "device,model,software,identifier,company": "Matrack SmartELD for Android,MA3000,1.0 and above,A30V01,Matrack Inc."
+    "device": "Matrack SmartELD for Android",
+    "model": "MA3000",
+    "software": "1.0 and above",
+    "identifier": "A30V01",
+    "company": "Matrack Inc."
   },
   {
-    "device,model,software,identifier,company": "HCSSELDIOS,GEO84A,1816.181017,GEO84A,HCSS"
+    "device": "HCSSELDIOS",
+    "model": "GEO84A",
+    "software": "1816.181017",
+    "identifier": "GEO84A",
+    "company": "HCSS"
   },
   {
-    "device,model,software,identifier,company": "Ready Fleet ELD,iOS and Calamp 3640,1.0.1923.200113,RFELD1,Ready Wireless"
+    "device": "Ready Fleet ELD",
+    "model": "iOS and Calamp 3640",
+    "software": "1.0.1923.200113",
+    "identifier": "RFELD1",
+    "company": "Ready Wireless"
   },
   {
-    "device,model,software,identifier,company": "FOCUS ELD,Android & CalAmp 3640,1.0.1905.190710 & up,LM423X,Focus fleet and fuel management inc"
+    "device": "FOCUS ELD",
+    "model": "Android & CalAmp 3640",
+    "software": "1.0.1905.190710 & up",
+    "identifier": "LM423X",
+    "company": "Focus fleet and fuel management inc"
   },
   {
-    "device,model,software,identifier,company": "Compliance Now,Android & Geometris,1.0.1905.190710,GEO001,Geosavi ELD"
+    "device": "Compliance Now",
+    "model": "Android & Geometris",
+    "software": "1.0.1905.190710",
+    "identifier": "GEO001",
+    "company": "Geosavi ELD"
   },
   {
-    "device,model,software,identifier,company": "ELD Fleet,Android & GenEx GNX-6,3.0.2116.210920 & up,ELDFLT,GPS Trackit"
+    "device": "ELD Fleet",
+    "model": "Android & GenEx GNX-6",
+    "software": "3.0.2116.210920 & up",
+    "identifier": "ELDFLT",
+    "company": "GPS Trackit"
   },
   {
-    "device,model,software,identifier,company": "InTouch ELD - iOS,Pacific Track,2116.210920 & up,ITELD1,InTouch"
+    "device": "InTouch ELD - iOS",
+    "model": "Pacific Track",
+    "software": "2116.210920 & up",
+    "identifier": "ITELD1",
+    "company": "InTouch"
   },
   {
-    "device,model,software,identifier,company": "InTouch ELD - Android,Geometris,3.0.2116.210920 & up,ITELD1,InTouch"
+    "device": "InTouch ELD - Android",
+    "model": "Geometris",
+    "software": "3.0.2116.210920 & up",
+    "identifier": "ITELD1",
+    "company": "InTouch"
   },
   {
-    "device,model,software,identifier,company": "driveTIME ELD,iOS & Geometris,1905.190415.1,DT0001,Cartasite"
+    "device": "driveTIME ELD",
+    "model": "iOS & Geometris",
+    "software": "1905.190415.1",
+    "identifier": "DT0001",
+    "company": "Cartasite"
   },
   {
-    "device,model,software,identifier,company": "ELD Fleet,CalAmp 4230 Hardwire with Android,3.0.2116.210920 & up,ELDFLT,GPS Trackit"
+    "device": "ELD Fleet",
+    "model": "CalAmp 4230 Hardwire with Android",
+    "software": "3.0.2116.210920 & up",
+    "identifier": "ELDFLT",
+    "company": "GPS Trackit"
   },
   {
-    "device,model,software,identifier,company": "Locus ELD,ELD004,2116.21092,ELD001,Locus GPS"
+    "device": "Locus ELD",
+    "model": "ELD004",
+    "software": "2116.21092",
+    "identifier": "ELD001",
+    "company": "Locus GPS"
   },
   {
-    "device,model,software,identifier,company": "Locus ELD,ELD001,3.0.2116.210920,ELD001,Locus GPS"
+    "device": "Locus ELD",
+    "model": "ELD001",
+    "software": "3.0.2116.210920",
+    "identifier": "ELD001",
+    "company": "Locus GPS"
   },
   {
-    "device,model,software,identifier,company": "ELD Fleet,Android & CalAmp 4230,3.0.2116.210920 & up,ELDFLT,GPS Trackit"
+    "device": "ELD Fleet",
+    "model": "Android & CalAmp 4230",
+    "software": "3.0.2116.210920 & up",
+    "identifier": "ELDFLT",
+    "company": "GPS Trackit"
   },
   {
-    "device,model,software,identifier,company": "ELD Fleet,iOS and CalAmp 3640,2116.210920 & up,ELDFLT,GPS Trackit"
+    "device": "ELD Fleet",
+    "model": "iOS and CalAmp 3640",
+    "software": "2116.210920 & up",
+    "identifier": "ELDFLT",
+    "company": "GPS Trackit"
   },
   {
-    "device,model,software,identifier,company": "Matrack SmartELD for Android,MA4000,1.0 and above,A34V01,Matrack Inc."
+    "device": "Matrack SmartELD for Android",
+    "model": "MA4000",
+    "software": "1.0 and above",
+    "identifier": "A34V01",
+    "company": "Matrack Inc."
   },
   {
-    "device,model,software,identifier,company": "MATRACK SmartELD for iOS,MA4000,1.0 and above,I34V01,Matrack Inc."
+    "device": "MATRACK SmartELD for iOS",
+    "model": "MA4000",
+    "software": "1.0 and above",
+    "identifier": "I34V01",
+    "company": "Matrack Inc."
   },
   {
-    "device,model,software,identifier,company": "StreetEagle ELD,ELDSAMTAB,194 or higher,SEELD3,\"InSight Mobile Data, Inc.\""
+    "device": "StreetEagle ELD",
+    "model": "ELDSAMTAB",
+    "software": "194 or higher",
+    "identifier": "SEELD3",
+    "company": "InSight Mobile Data, Inc."
   },
   {
-    "device,model,software,identifier,company": "CyntrX ELD Pro,Geometris and iOS,2116.210920 & up,FlexCX,CyntrX"
+    "device": "CyntrX ELD Pro",
+    "model": "Geometris and iOS",
+    "software": "2116.210920 & up",
+    "identifier": "FlexCX",
+    "company": "CyntrX"
   },
   {
-    "device,model,software,identifier,company": "Geotab Drive for Platform Science,PSG5000,5.7.2001 or Above,PG5000,Platform Science"
+    "device": "Geotab Drive for Platform Science",
+    "model": "PSG5000",
+    "software": "5.7.2001 or Above",
+    "identifier": "PG5000",
+    "company": "Platform Science"
   },
   {
-    "device,model,software,identifier,company": "Log n Drive (Android and Calamp LMU4230),Calamp LMU4230,3.0.2116.210920,CSE001,Computer Software Engineers"
+    "device": "Log n Drive (Android and Calamp LMU4230)",
+    "model": "Calamp LMU4230",
+    "software": "3.0.2116.210920",
+    "identifier": "CSE001",
+    "company": "Computer Software Engineers"
   },
   {
-    "device,model,software,identifier,company": "ELD4TRUCKING,ERS,2.21.32 and later,ERS174,ELD4TRUCKING LLC"
+    "device": "ELD4TRUCKING",
+    "model": "ERS",
+    "software": "2.21.32 and later",
+    "identifier": "ERS174",
+    "company": "ELD4TRUCKING LLC"
   },
   {
-    "device,model,software,identifier,company": "ELD 2 GO,GOMAX,2.40.0 and later,ERS200,ELD 2 GO"
+    "device": "ELD 2 GO",
+    "model": "GOMAX",
+    "software": "2.40.0 and later",
+    "identifier": "ERS200",
+    "company": "ELD 2 GO"
   },
   {
-    "device,model,software,identifier,company": "ELD ONE,OELD01,IOS3.4.0Android4.4.0,OWLA01,TMS ONE"
+    "device": "ELD ONE",
+    "model": "OELD01",
+    "software": "IOS3.4.0Android4.4.0",
+    "identifier": "OWLA01",
+    "company": "TMS ONE"
   },
   {
-    "device,model,software,identifier,company": "TruckX-ELD n/k/a ELD 0.2,XELD,2.1.13+,TRX927,TruckX Inc"
+    "device": "TruckX-ELD n/k/a ELD 0.2",
+    "model": "XELD",
+    "software": "2.1.13+",
+    "identifier": "TRX927",
+    "company": "TruckX Inc"
   },
   {
-    "device,model,software,identifier,company": "OnroadELD,OELD,1.0 or higher,onroad,Onroad Networks"
+    "device": "OnroadELD",
+    "model": "OELD",
+    "software": "1.0 or higher",
+    "identifier": "onroad",
+    "company": "Onroad Networks"
   },
   {
-    "device,model,software,identifier,company": "LB Tech HOS (Android Geometris),LBT26010,3.0.2112.210712+,ELDLB1,LB Technology Inc."
+    "device": "LB Tech HOS (Android Geometris)",
+    "model": "LBT26010",
+    "software": "3.0.2112.210712+",
+    "identifier": "ELDLB1",
+    "company": "LB Technology Inc."
   },
   {
-    "device,model,software,identifier,company": "ELDS HOS (Android),ELDS21009,3.0.2212.220905 & up,ELDS12,ELD Solutions"
+    "device": "ELDS HOS (Android)",
+    "model": "ELDS21009",
+    "software": "3.0.2212.220905 & up",
+    "identifier": "ELDS12",
+    "company": "ELD Solutions"
   },
   {
-    "device,model,software,identifier,company": "TT ELD PT30,ARN752,4.4.7 and higher,CZGS10,TT ELD Inc"
+    "device": "TT ELD PT30",
+    "model": "ARN752",
+    "software": "4.4.7 and higher",
+    "identifier": "CZGS10",
+    "company": "TT ELD Inc"
   },
   {
-    "device,model,software,identifier,company": "MasterELD,MELD03,MELDA3.0,MIOA01,NATIONAL TRANSPORTATION PARTNERS LLC"
+    "device": "MasterELD",
+    "model": "MELD03",
+    "software": "MELDA3.0",
+    "identifier": "MIOA01",
+    "company": "NATIONAL TRANSPORTATION PARTNERS LLC"
   },
   {
-    "device,model,software,identifier,company": "CarmaLink ELD,RHA10X0X,v1.0+,RHA10X,\"Carmalink, Inc.\""
+    "device": "CarmaLink ELD",
+    "model": "RHA10X0X",
+    "software": "v1.0+",
+    "identifier": "RHA10X",
+    "company": "Carmalink, Inc."
   },
   {
-    "device,model,software,identifier,company": "Sprint ELD iOS,PT30,1.01.01,SPR1NT,Sprint ELD"
+    "device": "Sprint ELD iOS",
+    "model": "PT30",
+    "software": "1.01.01",
+    "identifier": "SPR1NT",
+    "company": "Sprint ELD"
   },
   {
-    "device,model,software,identifier,company": "24HOS ELD / iOS,PT30,1.01.01,024HOS,24HOS ELD"
+    "device": "24HOS ELD / iOS",
+    "model": "PT30",
+    "software": "1.01.01",
+    "identifier": "024HOS",
+    "company": "24HOS ELD"
   },
   {
-    "device,model,software,identifier,company": "Trip ELD (iOS),PT30,1.01.01,TRIP77,Trip ELD"
+    "device": "Trip ELD (iOS)",
+    "model": "PT30",
+    "software": "1.01.01",
+    "identifier": "TRIP77",
+    "company": "Trip ELD"
   },
   {
-    "device,model,software,identifier,company": "HCSS ELD,HCSSGE1,1.20.1 and Above,ELDH01,\"Gorilla Fleet Safety, LLC\""
+    "device": "HCSS ELD",
+    "model": "HCSSGE1",
+    "software": "1.20.1 and Above",
+    "identifier": "ELDH01",
+    "company": "Gorilla Fleet Safety, LLC"
   },
   {
-    "device,model,software,identifier,company": "MTL ELD,MRS,2.2.24.or higher,MRS272,POWER ELD LLC"
+    "device": "MTL ELD",
+    "model": "MRS",
+    "software": "2.2.24.or higher",
+    "identifier": "MRS272",
+    "company": "POWER ELD LLC"
   },
   {
-    "device,model,software,identifier,company": "BLUE STAR ELD,BSE,1.0.0 or higher,BSE777,BLUE STAR ELD INC"
+    "device": "BLUE STAR ELD",
+    "model": "BSE",
+    "software": "1.0.0 or higher",
+    "identifier": "BSE777",
+    "company": "BLUE STAR ELD INC"
   },
   {
-    "device,model,software,identifier,company": "Hours Of Service,Android & CalAmp 4230,3.0.2116.210920,HOS002,\"Azuga, Inc.\""
+    "device": "Hours Of Service",
+    "model": "Android & CalAmp 4230",
+    "software": "3.0.2116.210920",
+    "identifier": "HOS002",
+    "company": "Azuga, Inc."
   },
   {
-    "device,model,software,identifier,company": "Shell Telematics ELD,SH9,5.7.2002.XXX & up,SHELL9,Shell Fleet Solutions"
+    "device": "Shell Telematics ELD",
+    "model": "SH9",
+    "software": "5.7.2002.XXX & up",
+    "identifier": "SHELL9",
+    "company": "Shell Fleet Solutions"
   },
   {
-    "device,model,software,identifier,company": "Stoneridge EZ-ELD Android,ELD1.0,App 1.0 or higher,EZELD1,Stoneridge Inc."
+    "device": "Stoneridge EZ-ELD Android",
+    "model": "ELD1.0",
+    "software": "App 1.0 or higher",
+    "identifier": "EZELD1",
+    "company": "Stoneridge Inc."
   },
   {
-    "device,model,software,identifier,company": "ELD4LSP,LSP-4,2.23.10 and later,LSP590,Logistics Service Provider LLC"
+    "device": "ELD4LSP",
+    "model": "LSP-4",
+    "software": "2.23.10 and later",
+    "identifier": "LSP590",
+    "company": "Logistics Service Provider LLC"
   },
   {
-    "device,model,software,identifier,company": "Hours of Service,iOS & CalAmp 3035,2116.21092,HOS002,\"Azuga, Inc.\""
+    "device": "Hours of Service",
+    "model": "iOS & CalAmp 3035",
+    "software": "2116.21092",
+    "identifier": "HOS002",
+    "company": "Azuga, Inc."
   },
   {
-    "device,model,software,identifier,company": "TRANSIT ELD,TRANSITELD1,1.0.0 or higher,TRSTE1,Transit ELD INC"
+    "device": "TRANSIT ELD",
+    "model": "TRANSITELD1",
+    "software": "1.0.0 or higher",
+    "identifier": "TRSTE1",
+    "company": "Transit ELD INC"
   },
   {
-    "device,model,software,identifier,company": "305 ELD,305002,789.171,2BR305,TWO BRO SECURITY & IT SOLUTIONS"
+    "device": "305 ELD",
+    "model": "305002",
+    "software": "789.171",
+    "identifier": "2BR305",
+    "company": "TWO BRO SECURITY & IT SOLUTIONS"
   },
   {
-    "device,model,software,identifier,company": "ELD MANDATE PLUS,EMPPT30,Android 23+ iOS 24+,ELDP30,ELD Mandate"
+    "device": "ELD MANDATE PLUS",
+    "model": "EMPPT30",
+    "software": "Android 23+ iOS 24+",
+    "identifier": "ELDP30",
+    "company": "ELD Mandate"
   },
   {
-    "device,model,software,identifier,company": "FIRST ELD V2.0,FRST,1.0.37 or higher.,FRS200,FIRST ELD LLC"
+    "device": "FIRST ELD V2.0",
+    "model": "FRST",
+    "software": "1.0.37 or higher.",
+    "identifier": "FRS200",
+    "company": "FIRST ELD LLC"
   },
   {
-    "device,model,software,identifier,company": "EGREEN ELD,EGREENELD1,1.0.0 or higher,EGREE1,Egreen ELD"
+    "device": "EGREEN ELD",
+    "model": "EGREENELD1",
+    "software": "1.0.0 or higher",
+    "identifier": "EGREE1",
+    "company": "Egreen ELD"
   },
   {
-    "device,model,software,identifier,company": "ORBCOMM Driver,FM5000,7.18.0 or Greater,ELDF5K,ORBCOMM"
+    "device": "ORBCOMM Driver",
+    "model": "FM5000",
+    "software": "7.18.0 or Greater",
+    "identifier": "ELDF5K",
+    "company": "ORBCOMM"
   },
   {
-    "device,model,software,identifier,company": "Mondo ELD HOS,MND-APL16,An900.156/iOS900.142,MNEL21,MONDOTRACKING SOLUTIONS LLC."
+    "device": "Mondo ELD HOS",
+    "model": "MND-APL16",
+    "software": "An900.156/iOS900.142",
+    "identifier": "MNEL21",
+    "company": "MONDOTRACKING SOLUTIONS LLC."
   },
   {
-    "device,model,software,identifier,company": "LorryTM ELD,LTM-TRK-001,187110520,87-001,Lorry Time"
+    "device": "LorryTM ELD",
+    "model": "LTM-TRK-001",
+    "software": "187110520",
+    "identifier": "87-001",
+    "company": "Lorry Time"
   },
   {
-    "device,model,software,identifier,company": "LorryTM ELD,LTM-TRK-001,187110520,87-001,Lorry Time"
+    "device": "LorryTM ELD",
+    "model": "LTM-TRK-001",
+    "software": "187110520",
+    "identifier": "87-001",
+    "company": "Lorry Time"
   },
   {
-    "device,model,software,identifier,company": "LorryTM ELD,LTM-TRK-001,187110520,87-001,Lorry Time"
+    "device": "LorryTM ELD",
+    "model": "LTM-TRK-001",
+    "software": "187110520",
+    "identifier": "87-001",
+    "company": "Lorry Time"
   },
   {
-    "device,model,software,identifier,company": "LorryTM ELD,LTM-TRK-001,187110520,87-001,Lorry Time"
+    "device": "LorryTM ELD",
+    "model": "LTM-TRK-001",
+    "software": "187110520",
+    "identifier": "87-001",
+    "company": "Lorry Time"
   },
   {
-    "device,model,software,identifier,company": "ClearPath ELD,TP-Pro,2.7 and above,TPPROF,\"Gorilla Fleet Safety, LLC\""
+    "device": "ClearPath ELD",
+    "model": "TP-Pro",
+    "software": "2.7 and above",
+    "identifier": "TPPROF",
+    "company": "Gorilla Fleet Safety, LLC"
   },
   {
-    "device,model,software,identifier,company": "Canada & US by Gorilla Safety,CUSGEOAN,5.6 and above,CAUS01,\"Gorilla Fleet Safety, LLC\""
+    "device": "Canada & US by Gorilla Safety",
+    "model": "CUSGEOAN",
+    "software": "5.6 and above",
+    "identifier": "CAUS01",
+    "company": "Gorilla Fleet Safety, LLC"
   },
   {
-    "device,model,software,identifier,company": "Sahara ELD,GDELD1000,2.0.8,SAHELD,SAHARA ELD LLC"
+    "device": "Sahara ELD",
+    "model": "GDELD1000",
+    "software": "2.0.8",
+    "identifier": "SAHELD",
+    "company": "SAHARA ELD LLC"
   },
   {
-    "device,model,software,identifier,company": "FACTOR ELD,FACTORELD1,1.0.0 or higher,FRELD1,HOST ELD LLC"
+    "device": "FACTOR ELD",
+    "model": "FACTORELD1",
+    "software": "1.0.0 or higher",
+    "identifier": "FRELD1",
+    "company": "HOST ELD LLC"
   },
   {
-    "device,model,software,identifier,company": "ISE Fleet Services powered by eFleetSuite,ANDA317,1.2.70.0A or higher,ISE001,\"ISE Fleet Services, LLC\""
+    "device": "ISE Fleet Services powered by eFleetSuite",
+    "model": "ANDA317",
+    "software": "1.2.70.0A or higher",
+    "identifier": "ISE001",
+    "company": "ISE Fleet Services, LLC"
   },
   {
-    "device,model,software,identifier,company": "FleetSharp- ELD,AGFS01,1.4.72 or higher,AGFS01,FleetSharp"
+    "device": "FleetSharp- ELD",
+    "model": "AGFS01",
+    "software": "1.4.72 or higher",
+    "identifier": "AGFS01",
+    "company": "FleetSharp"
   },
   {
-    "device,model,software,identifier,company": "CellutrakELD,GEO81,1.0.1625.6584,ELDTRK,Cellutrak Inc."
+    "device": "CellutrakELD",
+    "model": "GEO81",
+    "software": "1.0.1625.6584",
+    "identifier": "ELDTRK",
+    "company": "Cellutrak Inc."
   },
   {
-    "device,model,software,identifier,company": "Automile,AUTOMILE BOX 2,2.6.7 or higher,AUTELD,AUTOMILE"
+    "device": "Automile",
+    "model": "AUTOMILE BOX 2",
+    "software": "2.6.7 or higher",
+    "identifier": "AUTELD",
+    "company": "AUTOMILE"
   },
   {
-    "device,model,software,identifier,company": "Smarttruckpro,HOS900,1615.5268,HOS900,Smarttruckpro"
+    "device": "Smarttruckpro",
+    "model": "HOS900",
+    "software": "1615.5268",
+    "identifier": "HOS900",
+    "company": "Smarttruckpro"
   },
   {
-    "device,model,software,identifier,company": "Trimble TrimFleet Mobile TVG850,TFM001 (TVG 850 & Samsung or TCT Display),v6.0.1A,TFM001,Trimble"
+    "device": "Trimble TrimFleet Mobile TVG850",
+    "model": "TFM001 (TVG 850 & Samsung or TCT Display)",
+    "software": "v6.0.1A",
+    "identifier": "TFM001",
+    "company": "Trimble"
   },
   {
-    "device,model,software,identifier,company": "BSM Drive,ICMP01,6.0 or higher,ICMP01,BSM Technologies Ltd."
+    "device": "BSM Drive",
+    "model": "ICMP01",
+    "software": "6.0 or higher",
+    "identifier": "ICMP01",
+    "company": "BSM Technologies Ltd."
   },
   {
-    "device,model,software,identifier,company": "Trakopolis ELD,3799,1.3.37.1,TRK001,Trakopolis"
+    "device": "Trakopolis ELD",
+    "model": "3799",
+    "software": "1.3.37.1",
+    "identifier": "TRK001",
+    "company": "Trakopolis"
   },
   {
-    "device,model,software,identifier,company": "TSO ELD,TSO103,1621.6202 or higher,TSO101,TSO MOBILE by Tracking Solutions Corp"
+    "device": "TSO ELD",
+    "model": "TSO103",
+    "software": "1621.6202 or higher",
+    "identifier": "TSO101",
+    "company": "TSO MOBILE by Tracking Solutions Corp"
   },
   {
-    "device,model,software,identifier,company": "Geotab GO7 - J. J. Keller Android Tablet,G7C,Version 3 and higher,G7C003,\"J. J. Keller & Associates, Inc.\""
+    "device": "Geotab GO7 - J. J. Keller Android Tablet",
+    "model": "G7C",
+    "software": "Version 3 and higher",
+    "identifier": "G7C003",
+    "company": "J. J. Keller & Associates, Inc."
   },
   {
-    "device,model,software,identifier,company": "iFleetELD,tisels1,1.2.2.6 and higher,TISELD,Transportation Information Systems"
+    "device": "iFleetELD",
+    "model": "tisels1",
+    "software": "1.2.2.6 and higher",
+    "identifier": "TISELD",
+    "company": "Transportation Information Systems"
   },
   {
-    "device,model,software,identifier,company": "Titan GPS Logbook,TT6000 ELD Android,1.0.1905.190710 +,THOS01,Certified Tracking Solutions"
+    "device": "Titan GPS Logbook",
+    "model": "TT6000 ELD Android",
+    "software": "1.0.1905.190710 +",
+    "identifier": "THOS01",
+    "company": "Certified Tracking Solutions"
   },
   {
-    "device,model,software,identifier,company": "LogIT ELD,LogIT ELD0712,v237 or newer,LGTELD,LogIT ELD"
+    "device": "LogIT ELD",
+    "model": "LogIT ELD0712",
+    "software": "v237 or newer",
+    "identifier": "LGTELD",
+    "company": "LogIT ELD"
   },
   {
-    "device,model,software,identifier,company": "Trimble PULSE Driver Logs,TPDL001 (TVG670 and Android tablet),7.1 or higher,PDL001,Trimble"
+    "device": "Trimble PULSE Driver Logs",
+    "model": "TPDL001 (TVG670 and Android tablet)",
+    "software": "7.1 or higher",
+    "identifier": "PDL001",
+    "company": "Trimble"
   },
   {
-    "device,model,software,identifier,company": "Matrack SmartELD for iOS,MA3200,1.0 and above,I32V01,Matrack Inc."
+    "device": "Matrack SmartELD for iOS",
+    "model": "MA3200",
+    "software": "1.0 and above",
+    "identifier": "I32V01",
+    "company": "Matrack Inc."
   },
   {
-    "device,model,software,identifier,company": "Trimble PULSE Driver Logs,TPDL003 (TVG850 and Android tablet),7.1 or higher,PDL003,Trimble"
+    "device": "Trimble PULSE Driver Logs",
+    "model": "TPDL003 (TVG850 and Android tablet)",
+    "software": "7.1 or higher",
+    "identifier": "PDL003",
+    "company": "Trimble"
   },
   {
-    "device,model,software,identifier,company": "FAST AND SAFE ELD,FRS,2.0 or higher,FRS115,Fast and Safe llc"
+    "device": "FAST AND SAFE ELD",
+    "model": "FRS",
+    "software": "2.0 or higher",
+    "identifier": "FRS115",
+    "company": "Fast and Safe llc"
   },
   {
-    "device,model,software,identifier,company": "PrePass ELD,PPELD100,2,PPELD1,HELP Inc. Provider of PrePass"
+    "device": "PrePass ELD",
+    "model": "PPELD100",
+    "software": "2",
+    "identifier": "PPELD1",
+    "company": "HELP Inc. Provider of PrePass"
   },
   {
-    "device,model,software,identifier,company": "PRO DRIVER ELD,PRS,2.0 or higher,PRS149,ProDriverEld"
+    "device": "PRO DRIVER ELD",
+    "model": "PRS",
+    "software": "2.0 or higher",
+    "identifier": "PRS149",
+    "company": "ProDriverEld"
   },
   {
-    "device,model,software,identifier,company": "FOCUS ELD,IOS and CalAmp 3640,1905.190710 & up,LM423X,Focus fleet and fuel management inc"
+    "device": "FOCUS ELD",
+    "model": "IOS and CalAmp 3640",
+    "software": "1905.190710 & up",
+    "identifier": "LM423X",
+    "company": "Focus fleet and fuel management inc"
   },
   {
-    "device,model,software,identifier,company": "InTouch ELD - Android,IOSiX,3.0.2116.210920 & up,ITELD1,InTouch"
+    "device": "InTouch ELD - Android",
+    "model": "IOSiX",
+    "software": "3.0.2116.210920 & up",
+    "identifier": "ITELD1",
+    "company": "InTouch"
   },
   {
-    "device,model,software,identifier,company": "ELD Fleet,Android & Pacific Track,3.0.2116.210920 & up,ELDFLT,GPS Trackit"
+    "device": "ELD Fleet",
+    "model": "Android & Pacific Track",
+    "software": "3.0.2116.210920 & up",
+    "identifier": "ELDFLT",
+    "company": "GPS Trackit"
   },
   {
-    "device,model,software,identifier,company": "ELOG365,ERS,2.48.0 or higher,ERS127,EZ ELD Solutions Inc"
+    "device": "ELOG365",
+    "model": "ERS",
+    "software": "2.48.0 or higher",
+    "identifier": "ERS127",
+    "company": "EZ ELD Solutions Inc"
   },
   {
-    "device,model,software,identifier,company": "M2M ELD,M2M Geometris (iOS),2022.201222 +,M2M018,AAMP Global (Formerly M2M In Motion)"
+    "device": "M2M ELD",
+    "model": "M2M Geometris (iOS)",
+    "software": "2022.201222 +",
+    "identifier": "M2M018",
+    "company": "AAMP Global (Formerly M2M In Motion)"
   },
   {
-    "device,model,software,identifier,company": "M2M ELD,M2M Calamp (iOS),2022.201222 +,M2M018,AAMP Global (Formerly M2M In Motion)"
+    "device": "M2M ELD",
+    "model": "M2M Calamp (iOS)",
+    "software": "2022.201222 +",
+    "identifier": "M2M018",
+    "company": "AAMP Global (Formerly M2M In Motion)"
   },
   {
-    "device,model,software,identifier,company": "ELD Fleet,G3000 with iOS,2116.210920 & up,ELDFLT,GPS Trackit"
+    "device": "ELD Fleet",
+    "model": "G3000 with iOS",
+    "software": "2116.210920 & up",
+    "identifier": "ELDFLT",
+    "company": "GPS Trackit"
   },
   {
-    "device,model,software,identifier,company": "InTouch ELD - Android,CalAmp VeoSphere,3.0.2116.210920 & up,ITELD1,InTouch"
+    "device": "InTouch ELD - Android",
+    "model": "CalAmp VeoSphere",
+    "software": "3.0.2116.210920 & up",
+    "identifier": "ITELD1",
+    "company": "InTouch"
   },
   {
-    "device,model,software,identifier,company": "Locus ELD,ELD003,2116.21092,ELD001,Locus GPS"
+    "device": "Locus ELD",
+    "model": "ELD003",
+    "software": "2116.21092",
+    "identifier": "ELD001",
+    "company": "Locus GPS"
   },
   {
-    "device,model,software,identifier,company": "driveTIME,Android & Geometris,1.0.1905.190430,DT0001,Cartasite"
+    "device": "driveTIME",
+    "model": "Android & Geometris",
+    "software": "1.0.1905.190430",
+    "identifier": "DT0001",
+    "company": "Cartasite"
   },
   {
-    "device,model,software,identifier,company": "LiveViewGPS Hours Of Service,ELD-OBD-LE,3.0.2116.210920 min,LVEND1,LiveViewGPS"
+    "device": "LiveViewGPS Hours Of Service",
+    "model": "ELD-OBD-LE",
+    "software": "3.0.2116.210920 min",
+    "identifier": "LVEND1",
+    "company": "LiveViewGPS"
   },
   {
-    "device,model,software,identifier,company": "ELD Fleet,R3002,1.0.2011.200727,RAV002,Raven"
+    "device": "ELD Fleet",
+    "model": "R3002",
+    "software": "1.0.2011.200727",
+    "identifier": "RAV002",
+    "company": "Raven"
   },
   {
-    "device,model,software,identifier,company": "Omnitracs Mobile Computing Platform,110,AA1839R or Later,MCP110,\"Omnitracs, LLC\""
+    "device": "Omnitracs Mobile Computing Platform",
+    "model": "110",
+    "software": "AA1839R or Later",
+    "identifier": "MCP110",
+    "company": "Omnitracs, LLC"
   },
   {
-    "device,model,software,identifier,company": "Isotrak Mobile Compliance Pack,CalAmp LMU-4233,1.0.1905.190710,IMCP01,Isotrak Inc."
+    "device": "Isotrak Mobile Compliance Pack",
+    "model": "CalAmp LMU-4233",
+    "software": "1.0.1905.190710",
+    "identifier": "IMCP01",
+    "company": "Isotrak Inc."
   },
   {
-    "device,model,software,identifier,company": "ELDorado ELD,ERS,2.0 or higher,ERS186,ELDorado"
+    "device": "ELDorado ELD",
+    "model": "ERS",
+    "software": "2.0 or higher",
+    "identifier": "ERS186",
+    "company": "ELDorado"
   },
   {
-    "device,model,software,identifier,company": "E7 LOGS,E7LGV2,1.90 and higher,E7LG21,E7 LOGS CORP"
+    "device": "E7 LOGS",
+    "model": "E7LGV2",
+    "software": "1.90 and higher",
+    "identifier": "E7LG21",
+    "company": "E7 LOGS CORP"
   },
   {
-    "device,model,software,identifier,company": "ALL TRUCKERS ELD,ARS,2.0 or higher,ARS194,All Truckers ELD"
+    "device": "ALL TRUCKERS ELD",
+    "model": "ARS",
+    "software": "2.0 or higher",
+    "identifier": "ARS194",
+    "company": "All Truckers ELD"
   },
   {
-    "device,model,software,identifier,company": "TT ELD 40,PT40,5.0.1 and higher,TTAH49,TT ELD Inc"
+    "device": "TT ELD 40",
+    "model": "PT40",
+    "software": "5.0.1 and higher",
+    "identifier": "TTAH49",
+    "company": "TT ELD Inc"
   },
   {
-    "device,model,software,identifier,company": "PHOENIX ELD,PHOELD,2.109.81 and later,PRS973,Phoenix ELD"
+    "device": "PHOENIX ELD",
+    "model": "PHOELD",
+    "software": "2.109.81 and later",
+    "identifier": "PRS973",
+    "company": "Phoenix ELD"
   },
   {
-    "device,model,software,identifier,company": "Conti-GO Plug & Play ELD,CONTIGO1,4.3.3,CTAI01,\"Conti-GO Transportation Technologies, LLC\""
+    "device": "Conti-GO Plug & Play ELD",
+    "model": "CONTIGO1",
+    "software": "4.3.3",
+    "identifier": "CTAI01",
+    "company": "Conti-GO Transportation Technologies, LLC"
   },
   {
-    "device,model,software,identifier,company": "Smart Truck ELD,TNG JS V06,1.1 and up,ELDTN1,Smart Truck ELD"
+    "device": "Smart Truck ELD",
+    "model": "TNG JS V06",
+    "software": "1.1 and up",
+    "identifier": "ELDTN1",
+    "company": "Smart Truck ELD"
   },
   {
-    "device,model,software,identifier,company": "PSS ELD,PRS,2.2,PRS271,Pioneer Safety Solutions LLC"
+    "device": "PSS ELD",
+    "model": "PRS",
+    "software": "2.2",
+    "identifier": "PRS271",
+    "company": "Pioneer Safety Solutions LLC"
   },
   {
-    "device,model,software,identifier,company": "STEER RIGHT ELD,STRID,2.15-15 or higher.,SRS273,STEER RIGHT LLC"
+    "device": "STEER RIGHT ELD",
+    "model": "STRID",
+    "software": "2.15-15 or higher.",
+    "identifier": "SRS273",
+    "company": "STEER RIGHT LLC"
   },
   {
-    "device,model,software,identifier,company": "Optima ELD,OPTELD,3.12.0 and higher,OPTIMA,MBM OPTIMA TECH"
+    "device": "Optima ELD",
+    "model": "OPTELD",
+    "software": "3.12.0 and higher",
+    "identifier": "OPTIMA",
+    "company": "MBM OPTIMA TECH"
   },
   {
-    "device,model,software,identifier,company": "Hours Of Service,iOS & ATrack AK11,2116.21092,HOS002,\"Azuga, Inc.\""
+    "device": "Hours Of Service",
+    "model": "iOS & ATrack AK11",
+    "software": "2116.21092",
+    "identifier": "HOS002",
+    "company": "Azuga, Inc."
   },
   {
-    "device,model,software,identifier,company": "TestV0,V0,v0.0.0,DEV000,OpenEyes lnsurance Agency Inc"
+    "device": "TestV0",
+    "model": "V0",
+    "software": "v0.0.0",
+    "identifier": "DEV000",
+    "company": "OpenEyes lnsurance Agency Inc"
   },
   {
-    "device,model,software,identifier,company": "AllwaysTrack,AT001,1.16.1 and Above,ATN001,\"Gorilla Fleet Safety, LLC\""
+    "device": "AllwaysTrack",
+    "model": "AT001",
+    "software": "1.16.1 and Above",
+    "identifier": "ATN001",
+    "company": "Gorilla Fleet Safety, LLC"
   },
   {
-    "device,model,software,identifier,company": "Hours of Service,Android & CalAmp 3035,3.0.2116.210920,HOS002,\"Azuga, Inc.\""
+    "device": "Hours of Service",
+    "model": "Android & CalAmp 3035",
+    "software": "3.0.2116.210920",
+    "identifier": "HOS002",
+    "company": "Azuga, Inc."
   },
   {
-    "device,model,software,identifier,company": "Hours Of Service,Android & GenEx GNX-6,3.0.2116.210920,HOS002,\"Azuga, Inc.\""
+    "device": "Hours Of Service",
+    "model": "Android & GenEx GNX-6",
+    "software": "3.0.2116.210920",
+    "identifier": "HOS002",
+    "company": "Azuga, Inc."
   },
   {
-    "device,model,software,identifier,company": "Hours Of Service,Android & ATrack AK11,3.0.2116.210920,HOS002,\"Azuga, Inc.\""
+    "device": "Hours Of Service",
+    "model": "Android & ATrack AK11",
+    "software": "3.0.2116.210920",
+    "identifier": "HOS002",
+    "company": "Azuga, Inc."
   },
   {
-    "device,model,software,identifier,company": "HIGHEST ELD,HIG4ES,2.220.423,HIG385,HGRS"
+    "device": "HIGHEST ELD",
+    "model": "HIG4ES",
+    "software": "2.220.423",
+    "identifier": "HIG385",
+    "company": "HGRS"
   },
   {
-    "device,model,software,identifier,company": "Inthinc Connect,Pro400,3.5,PRO400,ORBCOMM"
+    "device": "Inthinc Connect",
+    "model": "Pro400",
+    "software": "3.5",
+    "identifier": "PRO400",
+    "company": "ORBCOMM"
   },
   {
-    "device,model,software,identifier,company": "Apex Ultima,Android & IOS,1,AELD01,Apex ELD Inc"
+    "device": "Apex Ultima",
+    "model": "Android & IOS",
+    "software": "1",
+    "identifier": "AELD01",
+    "company": "Apex ELD Inc"
   },
   {
-    "device,model,software,identifier,company": "FREEDOM LOGBOOK,SSLSD5,2.99 and up,FRD316,Freedom Log Book LLC"
+    "device": "FREEDOM LOGBOOK",
+    "model": "SSLSD5",
+    "software": "2.99 and up",
+    "identifier": "FRD316",
+    "company": "Freedom Log Book LLC"
   },
   {
-    "device,model,software,identifier,company": "LB technologies FleetTrack ELD,LBFTELD,2.6 and above,LBFT01,\"Gorilla Fleet Safety, LLC\""
+    "device": "LB technologies FleetTrack ELD",
+    "model": "LBFTELD",
+    "software": "2.6 and above",
+    "identifier": "LBFT01",
+    "company": "Gorilla Fleet Safety, LLC"
   },
   {
-    "device,model,software,identifier,company": "ELD Pro,SXIOSAN,1.17.1 and above,SIM001,\"Gorilla Fleet Safety, LLC\""
+    "device": "ELD Pro",
+    "model": "SXIOSAN",
+    "software": "1.17.1 and above",
+    "identifier": "SIM001",
+    "company": "Gorilla Fleet Safety, LLC"
   },
   {
-    "device,model,software,identifier,company": "DY+ ELD,PT30,1.0.0 or higher,DYE123,YUSUF WORLD GLOBAL LLC"
+    "device": "DY+ ELD",
+    "model": "PT30",
+    "software": "1.0.0 or higher",
+    "identifier": "DYE123",
+    "company": "YUSUF WORLD GLOBAL LLC"
   },
   {
-    "device,model,software,identifier,company": "SimpleX 2 Go,SIM2GO,2.6 and above,SIM2GO,\"Gorilla Fleet Safety, LLC\""
+    "device": "SimpleX 2 Go",
+    "model": "SIM2GO",
+    "software": "2.6 and above",
+    "identifier": "SIM2GO",
+    "company": "Gorilla Fleet Safety, LLC"
   },
   {
-    "device,model,software,identifier,company": "Royal Star ELD,RSELD,1.0.15 or higher,SRE150,ROYAL ELD"
+    "device": "Royal Star ELD",
+    "model": "RSELD",
+    "software": "1.0.15 or higher",
+    "identifier": "SRE150",
+    "company": "ROYAL ELD"
   },
   {
-    "device,model,software,identifier,company": "Netradyne ELD,D430,3.5.21.rc.7 and up,NED430,Netradyne"
+    "device": "Netradyne ELD",
+    "model": "D430",
+    "software": "3.5.21.rc.7 and up",
+    "identifier": "NED430",
+    "company": "Netradyne"
   },
   {
-    "device,model,software,identifier,company": "Netradyne ELD,D210,2.5.18 and up,NED210,Netradyne"
+    "device": "Netradyne ELD",
+    "model": "D210",
+    "software": "2.5.18 and up",
+    "identifier": "NED210",
+    "company": "Netradyne"
   },
   {
-    "device,model,software,identifier,company": "WAY ELD,PT30,1.0.0 or higher,WAY559,AVID GROUP SERVICES LLC"
+    "device": "WAY ELD",
+    "model": "PT30",
+    "software": "1.0.0 or higher",
+    "identifier": "WAY559",
+    "company": "AVID GROUP SERVICES LLC"
   },
   {
-    "device,model,software,identifier,company": "Porter ELD,Porter 1,1,POR247,Porter ELD"
+    "device": "Porter ELD",
+    "model": "Porter 1",
+    "software": "1",
+    "identifier": "POR247",
+    "company": "Porter ELD"
   },
   {
-    "device,model,software,identifier,company": "VDO RoadLog ELD,3290,12.01.00 and above,RDLG01,Continental"
+    "device": "VDO RoadLog ELD",
+    "model": "3290",
+    "software": "12.01.00 and above",
+    "identifier": "RDLG01",
+    "company": "Continental"
   },
   {
-    "device,model,software,identifier,company": "Blue Link GPS,BlueLink,3.0.6,WLI001,Eddy Stevens"
+    "device": "Blue Link GPS",
+    "model": "BlueLink",
+    "software": "3.0.6",
+    "identifier": "WLI001",
+    "company": "Eddy Stevens"
   },
   {
-    "device,model,software,identifier,company": "MobileTRAQ ELD Link1,MA-MBLT-ELD1,3.1.5,WLI001,\"Mobile Awareness, LLC\""
+    "device": "MobileTRAQ ELD Link1",
+    "model": "MA-MBLT-ELD1",
+    "software": "3.1.5",
+    "identifier": "WLI001",
+    "company": "Mobile Awareness, LLC"
   },
   {
-    "device,model,software,identifier,company": "PROPRO ELD,PROPRO,2.2 and up,PROPRO,HOS247 LLC"
+    "device": "PROPRO ELD",
+    "model": "PROPRO",
+    "software": "2.2 and up",
+    "identifier": "PROPRO",
+    "company": "HOS247 LLC"
   },
   {
-    "device,model,software,identifier,company": "!1Axle Bottlecap,Axle2018,6.0 and above,axe018,Axle Technologies Inc"
+    "device": "!1Axle Bottlecap",
+    "model": "Axle2018",
+    "software": "6.0 and above",
+    "identifier": "axe018",
+    "company": "Axle Technologies Inc"
   },
   {
-    "device,model,software,identifier,company": "TraceIT ELD,XTELD01,v2.0 and newer,TELD01,TraceIT LLC"
+    "device": "TraceIT ELD",
+    "model": "XTELD01",
+    "software": "v2.0 and newer",
+    "identifier": "TELD01",
+    "company": "TraceIT LLC"
   },
   {
-    "device,model,software,identifier,company": "Vnomics ELD,ELD-572,15 or later,57215A,Vnomics Corp"
+    "device": "Vnomics ELD",
+    "model": "ELD-572",
+    "software": "15 or later",
+    "identifier": "57215A",
+    "company": "Vnomics Corp"
   },
   {
-    "device,model,software,identifier,company": "AIKS ELOG PICPLUS,PCP4G,3.9.6 or Higher,WLI001,AikSphere Technologies Inc"
+    "device": "AIKS ELOG PICPLUS",
+    "model": "PCP4G",
+    "software": "3.9.6 or Higher",
+    "identifier": "WLI001",
+    "company": "AikSphere Technologies Inc"
   },
   {
-    "device,model,software,identifier,company": "PMS Electronic Logging Device,PMSE01,1,PMSELD,Propane Management Systems"
+    "device": "PMS Electronic Logging Device",
+    "model": "PMSE01",
+    "software": "1",
+    "identifier": "PMSELD",
+    "company": "Propane Management Systems"
   },
   {
-    "device,model,software,identifier,company": "Compliance Now,Android & Pacific Tracks,1.0.1905.190710,GEO001,Geosavi ELD"
+    "device": "Compliance Now",
+    "model": "Android & Pacific Tracks",
+    "software": "1.0.1905.190710",
+    "identifier": "GEO001",
+    "company": "Geosavi ELD"
   },
   {
-    "device,model,software,identifier,company": "InTouch ELD - iOS,CalAmp 4230,2116.210920 & up,ITELD1,InTouch"
+    "device": "InTouch ELD - iOS",
+    "model": "CalAmp 4230",
+    "software": "2116.210920 & up",
+    "identifier": "ITELD1",
+    "company": "InTouch"
   },
   {
-    "device,model,software,identifier,company": "ELD Fleet,Android & Calamp 3640,3.0.2116.210920 & up,ELDFLT,GPS Trackit"
+    "device": "ELD Fleet",
+    "model": "Android & Calamp 3640",
+    "software": "3.0.2116.210920 & up",
+    "identifier": "ELDFLT",
+    "company": "GPS Trackit"
   },
   {
-    "device,model,software,identifier,company": "ELD Fleet,Android & Geometris,3.0.2116.210920 & up,ELDFLT,GPS Trackit"
+    "device": "ELD Fleet",
+    "model": "Android & Geometris",
+    "software": "3.0.2116.210920 & up",
+    "identifier": "ELDFLT",
+    "company": "GPS Trackit"
   },
   {
-    "device,model,software,identifier,company": "FOCUS ELD,LM423X,1.0.1905.190710 & up,LM423X,Focus fleet and fuel management inc"
+    "device": "FOCUS ELD",
+    "model": "LM423X",
+    "software": "1.0.1905.190710 & up",
+    "identifier": "LM423X",
+    "company": "Focus fleet and fuel management inc"
   },
   {
-    "device,model,software,identifier,company": "Compliance Now,iOS & Pacific Tracks,1905.19071,GEO001,Geosavi ELD"
+    "device": "Compliance Now",
+    "model": "iOS & Pacific Tracks",
+    "software": "1905.19071",
+    "identifier": "GEO001",
+    "company": "Geosavi ELD"
   },
   {
-    "device,model,software,identifier,company": "ELD Fleet,Android & IOSiX,3.0.2116.210920 & up,ELDFLT,GPS Trackit"
+    "device": "ELD Fleet",
+    "model": "Android & IOSiX",
+    "software": "3.0.2116.210920 & up",
+    "identifier": "ELDFLT",
+    "company": "GPS Trackit"
   },
   {
-    "device,model,software,identifier,company": "TFM ELD,TFM100,Android4.8.1iOS3.5.2,TFM001,TFM GROUP INC."
+    "device": "TFM ELD",
+    "model": "TFM100",
+    "software": "Android4.8.1iOS3.5.2",
+    "identifier": "TFM001",
+    "company": "TFM GROUP INC."
   },
   {
-    "device,model,software,identifier,company": "M2M ELD,M2M Calamp (Android),1.0.2022.201130 +,M2M018,AAMP Global (Formerly M2M In Motion)"
+    "device": "M2M ELD",
+    "model": "M2M Calamp (Android)",
+    "software": "1.0.2022.201130 +",
+    "identifier": "M2M018",
+    "company": "AAMP Global (Formerly M2M In Motion)"
   },
   {
-    "device,model,software,identifier,company": "Locus ELD,ELD002,3.0.2116.210920,ELD001,Locus GPS"
+    "device": "Locus ELD",
+    "model": "ELD002",
+    "software": "3.0.2116.210920",
+    "identifier": "ELD001",
+    "company": "Locus GPS"
   },
   {
-    "device,model,software,identifier,company": "Isotrak Mobile Compliance Pack,CalAmp LMU-3640,1.0.2020.201026,IMCP01,Isotrak Inc."
+    "device": "Isotrak Mobile Compliance Pack",
+    "model": "CalAmp LMU-3640",
+    "software": "1.0.2020.201026",
+    "identifier": "IMCP01",
+    "company": "Isotrak Inc."
   },
   {
-    "device,model,software,identifier,company": "E-Log Plus Pacific Track iOS,ELP-PC110,1905.19071,ELP010,E-Log Plus"
+    "device": "E-Log Plus Pacific Track iOS",
+    "model": "ELP-PC110",
+    "software": "1905.19071",
+    "identifier": "ELP010",
+    "company": "E-Log Plus"
   },
   {
-    "device,model,software,identifier,company": "Atlas-Pro,XEL-002,2020.201026 or above,XEL002,HOS-Reporter"
+    "device": "Atlas-Pro",
+    "model": "XEL-002",
+    "software": "2020.201026 or above",
+    "identifier": "XEL002",
+    "company": "HOS-Reporter"
   },
   {
-    "device,model,software,identifier,company": "M2MIM ELD,M2M018 Calamp,1.0.2022.201130 +,M2M018,AAMP Global (Formerly M2M In Motion)"
+    "device": "M2MIM ELD",
+    "model": "M2M018 Calamp",
+    "software": "1.0.2022.201130 +",
+    "identifier": "M2M018",
+    "company": "AAMP Global (Formerly M2M In Motion)"
   },
   {
-    "device,model,software,identifier,company": "Astus ELD,Astus & iOS,1.0.2106.210505.1,AELD01,Astus/ETL Electronique"
+    "device": "Astus ELD",
+    "model": "Astus & iOS",
+    "software": "1.0.2106.210505.1",
+    "identifier": "AELD01",
+    "company": "Astus/ETL Electronique"
   },
   {
-    "device,model,software,identifier,company": "EPG Connect iOS Phone,EPG ELD 2,1.4,EPGIPH,EPG Solutions"
+    "device": "EPG Connect iOS Phone",
+    "model": "EPG ELD 2",
+    "software": "1.4",
+    "identifier": "EPGIPH",
+    "company": "EPG Solutions"
   },
   {
-    "device,model,software,identifier,company": "DYNAMIC ELD,DYMIC,2.25-6 or above,DRS242,Midwestern Logistics LLC"
+    "device": "DYNAMIC ELD",
+    "model": "DYMIC",
+    "software": "2.25-6 or above",
+    "identifier": "DRS242",
+    "company": "Midwestern Logistics LLC"
   },
   {
-    "device,model,software,identifier,company": "Trak iT ELD,Android & GNX-6,3.0.2114.210816 & up,ELD001,Trak iT Wireless Inc"
+    "device": "Trak iT ELD",
+    "model": "Android & GNX-6",
+    "software": "3.0.2114.210816 & up",
+    "identifier": "ELD001",
+    "company": "Trak iT Wireless Inc"
   },
   {
-    "device,model,software,identifier,company": "MasterELD,MELD02,MELDA2.0,MWLA01,NATIONAL TRANSPORTATION PARTNERS LLC"
+    "device": "MasterELD",
+    "model": "MELD02",
+    "software": "MELDA2.0",
+    "identifier": "MWLA01",
+    "company": "NATIONAL TRANSPORTATION PARTNERS LLC"
   },
   {
-    "device,model,software,identifier,company": "GT USA ELOGS,2.17.1 or up,GTU,GTU882,GT ELD"
+    "device": "GT USA ELOGS",
+    "model": "2.17.1 or up",
+    "software": "GTU",
+    "identifier": "GTU882",
+    "company": "GT ELD"
   },
   {
-    "device,model,software,identifier,company": "Trip ELD (Android),PT30,1.0.01,TRIP77,Trip ELD"
+    "device": "Trip ELD (Android)",
+    "model": "PT30",
+    "software": "1.0.01",
+    "identifier": "TRIP77",
+    "company": "Trip ELD"
   },
   {
-    "device,model,software,identifier,company": "MOONLIGHT ELD,MRS,2.200.311,MRS255,None"
+    "device": "MOONLIGHT ELD",
+    "model": "MRS",
+    "software": "2.200.311",
+    "identifier": "MRS255",
+    "company": "None"
   },
   {
-    "device,model,software,identifier,company": "A to Z ELD,OS1,207 or higher,ABC369,A to Z Appliance Services Inc."
+    "device": "A to Z ELD",
+    "model": "OS1",
+    "software": "207 or higher",
+    "identifier": "ABC369",
+    "company": "A to Z Appliance Services Inc."
   },
   {
-    "device,model,software,identifier,company": "FACTOR ELD,FRS,2.6.13 or higher,FRS278,HOST ELD LLC"
+    "device": "FACTOR ELD",
+    "model": "FRS",
+    "software": "2.6.13 or higher",
+    "identifier": "FRS278",
+    "company": "HOST ELD LLC"
   },
   {
-    "device,model,software,identifier,company": "ELDWISE,EWS,2.20.1 or up,EWS092,ELDWISE"
+    "device": "ELDWISE",
+    "model": "EWS",
+    "software": "2.20.1 or up",
+    "identifier": "EWS092",
+    "company": "ELDWISE"
   },
   {
-    "device,model,software,identifier,company": "Keep Tracking,KTEELDV1.1,1.1,KTE001,Keep Tracking"
+    "device": "Keep Tracking",
+    "model": "KTEELDV1.1",
+    "software": "1.1",
+    "identifier": "KTE001",
+    "company": "Keep Tracking"
   },
   {
-    "device,model,software,identifier,company": "LionEight ELD,VGG,3.2.1 and higher,RIDER8,Darex Solutions"
+    "device": "LionEight ELD",
+    "model": "VGG",
+    "software": "3.2.1 and higher",
+    "identifier": "RIDER8",
+    "company": "Darex Solutions"
   },
   {
-    "device,model,software,identifier,company": "Ashavi Global,ASHT01,1,ASHAV1,Ashavi Global"
+    "device": "Ashavi Global",
+    "model": "ASHT01",
+    "software": "1",
+    "identifier": "ASHAV1",
+    "company": "Ashavi Global"
   },
   {
-    "device,model,software,identifier,company": "Hours Of Service,Android & Suntech ST20,3.0.2116.210920,HOS002,\"Azuga, Inc.\""
+    "device": "Hours Of Service",
+    "model": "Android & Suntech ST20",
+    "software": "3.0.2116.210920",
+    "identifier": "HOS002",
+    "company": "Azuga, Inc."
   },
   {
-    "device,model,software,identifier,company": "Hours Of Service,iOS & IOSiX,2116.21092,HOS002,\"Azuga, Inc.\""
+    "device": "Hours Of Service",
+    "model": "iOS & IOSiX",
+    "software": "2116.21092",
+    "identifier": "HOS002",
+    "company": "Azuga, Inc."
   },
   {
-    "device,model,software,identifier,company": "PREMIERRIDE LOGS,1RIDE,2.200.259 or later,PRD391,PREMIERRIDE LOGS LLC"
+    "device": "PREMIERRIDE LOGS",
+    "model": "1RIDE",
+    "software": "2.200.259 or later",
+    "identifier": "PRD391",
+    "company": "PREMIERRIDE LOGS LLC"
   },
   {
-    "device,model,software,identifier,company": "Hours Of Service,Android & Xirgo,3.0.2116.210920,HOS002,\"Azuga, Inc.\""
+    "device": "Hours Of Service",
+    "model": "Android & Xirgo",
+    "software": "3.0.2116.210920",
+    "identifier": "HOS002",
+    "company": "Azuga, Inc."
   },
   {
-    "device,model,software,identifier,company": "Hours Of Service,iOS & Astus,2116.21092,HOS002,\"Azuga, Inc.\""
+    "device": "Hours Of Service",
+    "model": "iOS & Astus",
+    "software": "2116.21092",
+    "identifier": "HOS002",
+    "company": "Azuga, Inc."
   },
   {
-    "device,model,software,identifier,company": "Forward Thinking Systems - Field Warrior ELD (Garmin),FW-Garmin,5.0.130,FTSFW2,Forward Thinking Systems LLC"
+    "device": "Forward Thinking Systems - Field Warrior ELD (Garmin)",
+    "model": "FW-Garmin",
+    "software": "5.0.130",
+    "identifier": "FTSFW2",
+    "company": "Forward Thinking Systems LLC"
   },
   {
-    "device,model,software,identifier,company": "COBRA ELD,COBR,2.20.05 or above,COB980,Cobra Connect LLC"
+    "device": "COBRA ELD",
+    "model": "COBR",
+    "software": "2.20.05 or above",
+    "identifier": "COB980",
+    "company": "Cobra Connect LLC"
   },
   {
-    "device,model,software,identifier,company": "Blue Tree ELD,BT500 / BT504,4.38 and higher,ELD001,ORBCOMM"
+    "device": "Blue Tree ELD",
+    "model": "BT500 / BT504",
+    "software": "4.38 and higher",
+    "identifier": "ELD001",
+    "company": "ORBCOMM"
   },
   {
-    "device,model,software,identifier,company": "Zee HOS Compliance,TTELD101,1.0.0,F594EF,Zee App"
+    "device": "Zee HOS Compliance",
+    "model": "TTELD101",
+    "software": "1.0.0",
+    "identifier": "F594EF",
+    "company": "Zee App"
   },
   {
-    "device,model,software,identifier,company": "Ontime Logs PT,OTL100,1.2.6 and higher,c3ac23,ONTIME LOGS INC"
+    "device": "Ontime Logs PT",
+    "model": "OTL100",
+    "software": "1.2.6 and higher",
+    "identifier": "c3ac23",
+    "company": "ONTIME LOGS INC"
   },
   {
-    "device,model,software,identifier,company": "STATE ELOGS,ST8-E,2.93.19 or later,STE384,STATE ELOG LLC"
+    "device": "STATE ELOGS",
+    "model": "ST8-E",
+    "software": "2.93.19 or later",
+    "identifier": "STE384",
+    "company": "STATE ELOG LLC"
   },
   {
-    "device,model,software,identifier,company": "LorryTM ELD,LTM-TRK-001,0.2.3,87-001,Lorry Time"
+    "device": "LorryTM ELD",
+    "model": "LTM-TRK-001",
+    "software": "0.2.3",
+    "identifier": "87-001",
+    "company": "Lorry Time"
   },
   {
-    "device,model,software,identifier,company": "HCSS Pro,HCSSPR,2.6 and above,HCSSPR,\"Gorilla Fleet Safety, LLC\""
+    "device": "HCSS Pro",
+    "model": "HCSSPR",
+    "software": "2.6 and above",
+    "identifier": "HCSSPR",
+    "company": "Gorilla Fleet Safety, LLC"
   },
   {
-    "device,model,software,identifier,company": "Command Alkon Powered by Gorilla Safety,CAGPST,2.6 and above,CAGPST,\"Gorilla Fleet Safety, LLC\""
+    "device": "Command Alkon Powered by Gorilla Safety",
+    "model": "CAGPST",
+    "software": "2.6 and above",
+    "identifier": "CAGPST",
+    "company": "Gorilla Fleet Safety, LLC"
   },
   {
-    "device,model,software,identifier,company": "SUNSET LOGBOOK,SSET10,2.96 or up,SNS617,Sunset Logbook LLC"
+    "device": "SUNSET LOGBOOK",
+    "model": "SSET10",
+    "software": "2.96 or up",
+    "identifier": "SNS617",
+    "company": "Sunset Logbook LLC"
   },
   {
-    "device,model,software,identifier,company": "Sunset Logs,PT-30,1.1.1 or higher,BGY652,Sunset Logbook LLC"
+    "device": "Sunset Logs",
+    "model": "PT-30",
+    "software": "1.1.1 or higher",
+    "identifier": "BGY652",
+    "company": "Sunset Logbook LLC"
   },
   {
-    "device,model,software,identifier,company": "AccuGPS,OBD-Smart-19,1.1,ACCU19,AccuGPS"
+    "device": "AccuGPS",
+    "model": "OBD-Smart-19",
+    "software": "1.1",
+    "identifier": "ACCU19",
+    "company": "AccuGPS"
   },
   {
-    "device,model,software,identifier,company": ".NoFeeELD,LMU4230L,2.2,VB0G13,iConnect Inc."
+    "device": ".NoFeeELD",
+    "model": "LMU4230L",
+    "software": "2.2",
+    "identifier": "VB0G13",
+    "company": "iConnect Inc."
   },
   {
-    "device,model,software,identifier,company": "GPSi Fleet,#REF!,1.0.1625.6584,TTELD1,GPSi"
+    "device": "GPSi Fleet",
+    "model": "#REF!",
+    "software": "1.0.1625.6584",
+    "identifier": "TTELD1",
+    "company": "GPSi"
   },
   {
-    "device,model,software,identifier,company": "ZED ELD,\"IOT-02, IOT-03\",3.8,ZEDELD,Zed Connect Inc."
+    "device": "ZED ELD",
+    "model": "IOT-02, IOT-03",
+    "software": "3.8",
+    "identifier": "ZEDELD",
+    "company": "Zed Connect Inc."
   },
   {
-    "device,model,software,identifier,company": "Haulynx ELD (The FREE ELD),M1,1.0.17 and above,HAUL01,\"Xpress Technologies, Inc.\""
+    "device": "Haulynx ELD (The FREE ELD)",
+    "model": "M1",
+    "software": "1.0.17 and above",
+    "identifier": "HAUL01",
+    "company": "Xpress Technologies, Inc."
   },
   {
-    "device,model,software,identifier,company": "GPS FAST ELD,GFE CANADA 2020,2.6.7,WLI001,GPS FAST LIMITED."
+    "device": "GPS FAST ELD",
+    "model": "GFE CANADA 2020",
+    "software": "2.6.7",
+    "identifier": "WLI001",
+    "company": "GPS FAST LIMITED."
   },
   {
-    "device,model,software,identifier,company": "ZoomLog,ZML001,1.0 or higher,ZML001,Beacon Innovations Group Inc."
+    "device": "ZoomLog",
+    "model": "ZML001",
+    "software": "1.0 or higher",
+    "identifier": "ZML001",
+    "company": "Beacon Innovations Group Inc."
   },
   {
-    "device,model,software,identifier,company": "ONE20 F-ELD for Android,PT30,1.1 or higher,ONE20A,\"ONE20, Inc.\""
+    "device": "ONE20 F-ELD for Android",
+    "model": "PT30",
+    "software": "1.1 or higher",
+    "identifier": "ONE20A",
+    "company": "ONE20, Inc."
   },
   {
-    "device,model,software,identifier,company": "ONE20 F-ELD for iOS,PT30,1.1 or higher,ONE20I,\"ONE20, Inc.\""
+    "device": "ONE20 F-ELD for iOS",
+    "model": "PT30",
+    "software": "1.1 or higher",
+    "identifier": "ONE20I",
+    "company": "ONE20, Inc."
   },
   {
-    "device,model,software,identifier,company": ".ELD-Discounts,LMU4230K,2.2,VB0G12,iConnect Inc."
+    "device": ".ELD-Discounts",
+    "model": "LMU4230K",
+    "software": "2.2",
+    "identifier": "VB0G12",
+    "company": "iConnect Inc."
   },
   {
-    "device,model,software,identifier,company": "IntegrityELD,ELD-S,1.0.1905.190710,INT001,Integrity Fleet Solutions"
+    "device": "IntegrityELD",
+    "model": "ELD-S",
+    "software": "1.0.1905.190710",
+    "identifier": "INT001",
+    "company": "Integrity Fleet Solutions"
   },
   {
-    "device,model,software,identifier,company": "BreakerLog ELD,BLELD-5 and higher,5.0 and higher,ELDMCB,\"Carrus Mobile, Inc.\""
+    "device": "BreakerLog ELD",
+    "model": "BLELD-5 and higher",
+    "software": "5.0 and higher",
+    "identifier": "ELDMCB",
+    "company": "Carrus Mobile, Inc."
   },
   {
-    "device,model,software,identifier,company": "Dumax ELD,PT30,1,PT30-0,DUMAX GPS"
+    "device": "Dumax ELD",
+    "model": "PT30",
+    "software": "1",
+    "identifier": "PT30-0",
+    "company": "DUMAX GPS"
   },
   {
-    "device,model,software,identifier,company": "TSO ELD,TSO101,1621.6202 or higher,TSO101,TSO MOBILE by Tracking Solutions Corp"
+    "device": "TSO ELD",
+    "model": "TSO101",
+    "software": "1621.6202 or higher",
+    "identifier": "TSO101",
+    "company": "TSO MOBILE by Tracking Solutions Corp"
   },
   {
-    "device,model,software,identifier,company": "Descartes Telematics - Smart Device,DSG ELD SD 4200,18.01 or higher,DSGSD1,The Descartes Systems Group Inc"
+    "device": "Descartes Telematics - Smart Device",
+    "model": "DSG ELD SD 4200",
+    "software": "18.01 or higher",
+    "identifier": "DSGSD1",
+    "company": "The Descartes Systems Group Inc"
   },
   {
-    "device,model,software,identifier,company": "Trucker Path ELD,Android VT-001,2.9.0.0,TPATHA,Trucker Path"
+    "device": "Trucker Path ELD",
+    "model": "Android VT-001",
+    "software": "2.9.0.0",
+    "identifier": "TPATHA",
+    "company": "Trucker Path"
   },
   {
-    "device,model,software,identifier,company": "Super Dispatch ELD,PT30_953C,1.0.0,2Xy8aB,Super Dispatch"
+    "device": "Super Dispatch ELD",
+    "model": "PT30_953C",
+    "software": "1.0.0",
+    "identifier": "2Xy8aB",
+    "company": "Super Dispatch"
   },
   {
-    "device,model,software,identifier,company": "eLogPro,NFTELP-001,1,ELP001,National Fleet Tracking"
+    "device": "eLogPro",
+    "model": "NFTELP-001",
+    "software": "1",
+    "identifier": "ELP001",
+    "company": "National Fleet Tracking"
   },
   {
-    "device,model,software,identifier,company": "TM-ELD,TM-200,2.2.50,TM0002,TFM GROUP INC."
+    "device": "TM-ELD",
+    "model": "TM-200",
+    "software": "2.2.50",
+    "identifier": "TM0002",
+    "company": "TFM GROUP INC."
   },
   {
-    "device,model,software,identifier,company": "FOCUS ELD,Android & GNX-6,1.0.1905.190710 & up,LM423X,Focus fleet and fuel management inc"
+    "device": "FOCUS ELD",
+    "model": "Android & GNX-6",
+    "software": "1.0.1905.190710 & up",
+    "identifier": "LM423X",
+    "company": "Focus fleet and fuel management inc"
   },
   {
-    "device,model,software,identifier,company": "GFI eLogs,Android and iOS Xirgo XT6300,2106.210505 or more,GFI001,GFI Systems Inc."
+    "device": "GFI eLogs",
+    "model": "Android and iOS Xirgo XT6300",
+    "software": "2106.210505 or more",
+    "identifier": "GFI001",
+    "company": "GFI Systems Inc."
   },
   {
-    "device,model,software,identifier,company": "Eleos Drive ELD,\"GO6, GO7, GO8, GO9, ATT-GO7, ATT-GO8, & ATT-GO9.\",5.7.1804 or above,ELEOS1,\"Eleos Technologies, LLC\""
+    "device": "Eleos Drive ELD",
+    "model": "GO6, GO7, GO8, GO9, ATT-GO7, ATT-GO8, & ATT-GO9.",
+    "software": "5.7.1804 or above",
+    "identifier": "ELEOS1",
+    "company": "Eleos Technologies, LLC"
   },
   {
-    "device,model,software,identifier,company": "Log n Drive (Android & Atracks AX11),AX11-ATRACKS,3.0.2116.210920,CSE001,Computer Software Engineers"
+    "device": "Log n Drive (Android & Atracks AX11)",
+    "model": "AX11-ATRACKS",
+    "software": "3.0.2116.210920",
+    "identifier": "CSE001",
+    "company": "Computer Software Engineers"
   },
   {
-    "device,model,software,identifier,company": "MasTrack ELD,MT-BasicELD,1.0.1921.191216,MAS001,Mastrack"
+    "device": "MasTrack ELD",
+    "model": "MT-BasicELD",
+    "software": "1.0.1921.191216",
+    "identifier": "MAS001",
+    "company": "Mastrack"
   },
   {
-    "device,model,software,identifier,company": "CDSUS ELD,CRS,2.0 or higher,CRS167,CDSUS"
+    "device": "CDSUS ELD",
+    "model": "CRS",
+    "software": "2.0 or higher",
+    "identifier": "CRS167",
+    "company": "CDSUS"
   },
   {
-    "device,model,software,identifier,company": "E-Log Plus Pacific Track,ELP-PC100,1.0.1905.190710,ELP010,E-Log Plus"
+    "device": "E-Log Plus Pacific Track",
+    "model": "ELP-PC100",
+    "software": "1.0.1905.190710",
+    "identifier": "ELP010",
+    "company": "E-Log Plus"
   },
   {
-    "device,model,software,identifier,company": "Isotrak Mobile Compliance Pack,G3000,1.0.1718-1719,IMCP01,Isotrak Inc."
+    "device": "Isotrak Mobile Compliance Pack",
+    "model": "G3000",
+    "software": "1.0.1718-1719",
+    "identifier": "IMCP01",
+    "company": "Isotrak Inc."
   },
   {
-    "device,model,software,identifier,company": "Astus ELD,Astus & Android,1.0.2106.210505.1,AELD01,Astus/ETL Electronique"
+    "device": "Astus ELD",
+    "model": "Astus & Android",
+    "software": "1.0.2106.210505.1",
+    "identifier": "AELD01",
+    "company": "Astus/ETL Electronique"
   },
   {
-    "device,model,software,identifier,company": "LB Tech HOS (iOS Geometris),LBT26011,2112.210712+,ELDLB1,LB Technology Inc."
+    "device": "LB Tech HOS (iOS Geometris)",
+    "model": "LBT26011",
+    "software": "2112.210712+",
+    "identifier": "ELDLB1",
+    "company": "LB Technology Inc."
   },
   {
-    "device,model,software,identifier,company": "EPG Connect iOS Tablet,EPG ELD 3,1.3,EPGIOS,EPG Solutions"
+    "device": "EPG Connect iOS Tablet",
+    "model": "EPG ELD 3",
+    "software": "1.3",
+    "identifier": "EPGIOS",
+    "company": "EPG Solutions"
   },
   {
-    "device,model,software,identifier,company": "CMG ELD,CRS,2.0 or higher,CRS204,Cargo Management Group Inc"
+    "device": "CMG ELD",
+    "model": "CRS",
+    "software": "2.0 or higher",
+    "identifier": "CRS204",
+    "company": "Cargo Management Group Inc"
   },
   {
-    "device,model,software,identifier,company": "ELDS HOS (iOS),ELDS21009,2212.220905 and up,ELDS12,ELD Solutions"
+    "device": "ELDS HOS (iOS)",
+    "model": "ELDS21009",
+    "software": "2212.220905 and up",
+    "identifier": "ELDS12",
+    "company": "ELD Solutions"
   },
   {
-    "device,model,software,identifier,company": "LOOKTRUCK ELD,LTRU,2.200.364 and later,LRS203,LUCK TRUCK LLC"
+    "device": "LOOKTRUCK ELD",
+    "model": "LTRU",
+    "software": "2.200.364 and later",
+    "identifier": "LRS203",
+    "company": "LUCK TRUCK LLC"
   },
   {
-    "device,model,software,identifier,company": "GLS ELD,GLS,2.0 or higher,GLS241,GLOBAL LOGISTICS SYSTEM ELD LLC"
+    "device": "GLS ELD",
+    "model": "GLS",
+    "software": "2.0 or higher",
+    "identifier": "GLS241",
+    "company": "GLOBAL LOGISTICS SYSTEM ELD LLC"
   },
   {
-    "device,model,software,identifier,company": "Trak iT ELD,iOS & GNX-6,2114.210829 & up,ELD001,Trak iT Wireless Inc"
+    "device": "Trak iT ELD",
+    "model": "iOS & GNX-6",
+    "software": "2114.210829 & up",
+    "identifier": "ELD001",
+    "company": "Trak iT Wireless Inc"
   },
   {
-    "device,model,software,identifier,company": "Linxup VT ELD,Android & Geometris 87/88,3.0.2120.211209 & up,LXVT01,Linxup"
+    "device": "Linxup VT ELD",
+    "model": "Android & Geometris 87/88",
+    "software": "3.0.2120.211209 & up",
+    "identifier": "LXVT01",
+    "company": "Linxup"
   },
   {
-    "device,model,software,identifier,company": "TOP TRUCK ELD,TRS,2.0 or higher,TRS249,TOP ELD CORP"
+    "device": "TOP TRUCK ELD",
+    "model": "TRS",
+    "software": "2.0 or higher",
+    "identifier": "TRS249",
+    "company": "TOP ELD CORP"
   },
   {
-    "device,model,software,identifier,company": "Elog Driver,FM3001,2.51,SS17EL,My Safe Fleet"
+    "device": "Elog Driver",
+    "model": "FM3001",
+    "software": "2.51",
+    "identifier": "SS17EL",
+    "company": "My Safe Fleet"
   },
   {
-    "device,model,software,identifier,company": "RENAISSANCE ELD,RNSSNC,2.26.1 and up,RNS592,RENAISSANCE ELD"
+    "device": "RENAISSANCE ELD",
+    "model": "RNSSNC",
+    "software": "2.26.1 and up",
+    "identifier": "RNS592",
+    "company": "RENAISSANCE ELD"
   },
   {
-    "device,model,software,identifier,company": "Phantom ELD / Android,PT30,1.0.01,PHNT0M,Phantom ELD"
+    "device": "Phantom ELD / Android",
+    "model": "PT30",
+    "software": "1.0.01",
+    "identifier": "PHNT0M",
+    "company": "Phantom ELD"
   },
   {
-    "device,model,software,identifier,company": "DRAGON ELD,DRA,2.13.15 and later,DRA782,Dragon ELD"
+    "device": "DRAGON ELD",
+    "model": "DRA",
+    "software": "2.13.15 and later",
+    "identifier": "DRA782",
+    "company": "Dragon ELD"
   },
   {
-    "device,model,software,identifier,company": "Hours Of Service,iOS & Atlas,2116.21092,HOS002,\"Azuga, Inc.\""
+    "device": "Hours Of Service",
+    "model": "iOS & Atlas",
+    "software": "2116.21092",
+    "identifier": "HOS002",
+    "company": "Azuga, Inc."
   },
   {
-    "device,model,software,identifier,company": "Hours Of Service,Android & ATrack AX11,3.0.2116.210920,HOS002,\"Azuga, Inc.\""
+    "device": "Hours Of Service",
+    "model": "Android & ATrack AX11",
+    "software": "3.0.2116.210920",
+    "identifier": "HOS002",
+    "company": "Azuga, Inc."
   },
   {
-    "device,model,software,identifier,company": "AirELD,Android & PT30,Version 1+,ARELD3,Aireld Technologies"
+    "device": "AirELD",
+    "model": "Android & PT30",
+    "software": "Version 1+",
+    "identifier": "ARELD3",
+    "company": "Aireld Technologies"
   },
   {
-    "device,model,software,identifier,company": "Hours of Service,Android & Calamp 3640,3.0.2116.210920,HOS002,\"Azuga, Inc.\""
+    "device": "Hours of Service",
+    "model": "Android & Calamp 3640",
+    "software": "3.0.2116.210920",
+    "identifier": "HOS002",
+    "company": "Azuga, Inc."
   },
   {
-    "device,model,software,identifier,company": "Gorilla Safety Compact ELD,GS0002,4.21.1 And Above,GS0002,\"Gorilla Fleet Safety, LLC\""
+    "device": "Gorilla Safety Compact ELD",
+    "model": "GS0002",
+    "software": "4.21.1 And Above",
+    "identifier": "GS0002",
+    "company": "Gorilla Fleet Safety, LLC"
   },
   {
-    "device,model,software,identifier,company": "Safe ELD,SafeELD-Android,eld-v-5,ELD42A,\"BEMOREX, INC\""
+    "device": "Safe ELD",
+    "model": "SafeELD-Android",
+    "software": "eld-v-5",
+    "identifier": "ELD42A",
+    "company": "BEMOREX, INC"
   },
   {
-    "device,model,software,identifier,company": "USPower ELD,USPower1,1.0.0 or higher,USPWR1,POWER ELD LLC"
+    "device": "USPower ELD",
+    "model": "USPower1",
+    "software": "1.0.0 or higher",
+    "identifier": "USPWR1",
+    "company": "POWER ELD LLC"
   },
   {
-    "device,model,software,identifier,company": "ELDX,XGEOAN,1.17.1 and Above,ELDX03,\"Gorilla Fleet Safety, LLC\""
+    "device": "ELDX",
+    "model": "XGEOAN",
+    "software": "1.17.1 and Above",
+    "identifier": "ELDX03",
+    "company": "Gorilla Fleet Safety, LLC"
   },
   {
-    "device,model,software,identifier,company": "IRONMAN ELD,IRON300,2.22.02 or up,IRM881,IRONMAN ELD"
+    "device": "IRONMAN ELD",
+    "model": "IRON300",
+    "software": "2.22.02 or up",
+    "identifier": "IRM881",
+    "company": "IRONMAN ELD"
   },
   {
-    "device,model,software,identifier,company": "Stoneridge EZ-ELD,ELD1.0,App 1.0 or higher,EZELD1,Stoneridge Inc."
+    "device": "Stoneridge EZ-ELD",
+    "model": "ELD1.0",
+    "software": "App 1.0 or higher",
+    "identifier": "EZELD1",
+    "company": "Stoneridge Inc."
   },
   {
-    "device,model,software,identifier,company": "United Eld,UE002,4.4.5,UEI002,ROAD STAR INC."
+    "device": "United Eld",
+    "model": "UE002",
+    "software": "4.4.5",
+    "identifier": "UEI002",
+    "company": "ROAD STAR INC."
   },
   {
-    "device,model,software,identifier,company": "Novalinq ELD,NE100,1.0.0,NELD10,\"Novalinq, Inc.\""
+    "device": "Novalinq ELD",
+    "model": "NE100",
+    "software": "1.0.0",
+    "identifier": "NELD10",
+    "company": "Novalinq, Inc."
   },
   {
-    "device,model,software,identifier,company": "Patriot ELD,PE0001,2.6 and Above,PEELD1,\"Gorilla Fleet Safety, LLC\""
+    "device": "Patriot ELD",
+    "model": "PE0001",
+    "software": "2.6 and Above",
+    "identifier": "PEELD1",
+    "company": "Gorilla Fleet Safety, LLC"
   },
   {
-    "device,model,software,identifier,company": "EV ELD IOSIX,EV 2,2.0 or higher,G711H3,Ev ELD Inc."
+    "device": "EV ELD IOSIX",
+    "model": "EV 2",
+    "software": "2.0 or higher",
+    "identifier": "G711H3",
+    "company": "Ev ELD Inc."
   },
   {
-    "device,model,software,identifier,company": "Safe ELD,SafeELD-IOS,eld-v-5,ELD42A,\"BEMOREX, INC\""
+    "device": "Safe ELD",
+    "model": "SafeELD-IOS",
+    "software": "eld-v-5",
+    "identifier": "ELD42A",
+    "company": "BEMOREX, INC"
   },
   {
-    "device,model,software,identifier,company": "USFAST ELD,USFASTELD1,1.0.0 or higher,UFE021,USFAST ELD"
+    "device": "USFAST ELD",
+    "model": "USFASTELD1",
+    "software": "1.0.0 or higher",
+    "identifier": "UFE021",
+    "company": "USFAST ELD"
   },
   {
-    "device,model,software,identifier,company": "LorryTM ELD,LTM-TRK-002,0.6.0,87-001,Lorry Time"
+    "device": "LorryTM ELD",
+    "model": "LTM-TRK-002",
+    "software": "0.6.0",
+    "identifier": "87-001",
+    "company": "Lorry Time"
   },
   {
-    "device,model,software,identifier,company": "LorryTM ELD,LTM-TRK-001,187110520,87-001,Lorry Time"
+    "device": "LorryTM ELD",
+    "model": "LTM-TRK-001",
+    "software": "187110520",
+    "identifier": "87-001",
+    "company": "Lorry Time"
   },
   {
-    "device,model,software,identifier,company": "LorryTM ELD,LTM-TRK-001,187110520,87-001,Lorry Time"
+    "device": "LorryTM ELD",
+    "model": "LTM-TRK-001",
+    "software": "187110520",
+    "identifier": "87-001",
+    "company": "Lorry Time"
   },
   {
-    "device,model,software,identifier,company": "ZIGZAG ELD,ZGZ,1.4 and higher,ZGZ001,ZIGZAG SOLUTIONS LLC"
+    "device": "ZIGZAG ELD",
+    "model": "ZGZ",
+    "software": "1.4 and higher",
+    "identifier": "ZGZ001",
+    "company": "ZIGZAG SOLUTIONS LLC"
   },
   {
-    "device,model,software,identifier,company": "Unione Eld,Android & PT30,1.1.6,UNI001,UNIONE LLC"
+    "device": "Unione Eld",
+    "model": "Android & PT30",
+    "software": "1.1.6",
+    "identifier": "UNI001",
+    "company": "UNIONE LLC"
   },
   {
-    "device,model,software,identifier,company": "GTS ELD,213W01,V2.0.1,GTS18A,\"Global Telecommunication Services, Inc.\""
+    "device": "GTS ELD",
+    "model": "213W01",
+    "software": "V2.0.1",
+    "identifier": "GTS18A",
+    "company": "Global Telecommunication Services, Inc."
   },
   {
-    "device,model,software,identifier,company": "Light and Travel ELD,LNTRA,2.19.08 and later,LNT780,LIGHT AND TRAVEL LLC"
+    "device": "Light and Travel ELD",
+    "model": "LNTRA",
+    "software": "2.19.08 and later",
+    "identifier": "LNT780",
+    "company": "LIGHT AND TRAVEL LLC"
   },
   {
-    "device,model,software,identifier,company": "RT ELD Plus - ACCURATE ELITE,RT-ELITE-BLE3647,1.4,RTEL47,Rollingtrans"
+    "device": "RT ELD Plus - ACCURATE ELITE",
+    "model": "RT-ELITE-BLE3647",
+    "software": "1.4",
+    "identifier": "RTEL47",
+    "company": "Rollingtrans"
   },
   {
-    "device,model,software,identifier,company": "P3TS,P3TS,\"Andr 5.10, iOS 5.10\",TTSP3T,Top Tracking System LLC"
+    "device": "P3TS",
+    "model": "P3TS",
+    "software": "Andr 5.10, iOS 5.10",
+    "identifier": "TTSP3T",
+    "company": "Top Tracking System LLC"
   },
   {
-    "device,model,software,identifier,company": "My Driver Book,MDB-BLE-V1,1.0.0,DB-BLE,\"My Driver Book, Inc\""
+    "device": "My Driver Book",
+    "model": "MDB-BLE-V1",
+    "software": "1.0.0",
+    "identifier": "DB-BLE",
+    "company": "My Driver Book, Inc"
   },
   {
-    "device,model,software,identifier,company": "Club ELD / Android,PT30,1.0.01,01CLUB,Club ELD"
+    "device": "Club ELD / Android",
+    "model": "PT30",
+    "software": "1.0.01",
+    "identifier": "01CLUB",
+    "company": "Club ELD"
   },
   {
-    "device,model,software,identifier,company": "FWING ELD for Apple,FW-1,1.0.0,FWING1,FWING GROUP LLC"
+    "device": "FWING ELD for Apple",
+    "model": "FW-1",
+    "software": "1.0.0",
+    "identifier": "FWING1",
+    "company": "FWING GROUP LLC"
   },
   {
-    "device,model,software,identifier,company": "StreetEagle ELD with SE Utility Tablet,ELDSEU,1.1.0.0 or above,ELDSEU,\"InSight Mobile Data, Inc.\""
+    "device": "StreetEagle ELD with SE Utility Tablet",
+    "model": "ELDSEU",
+    "software": "1.1.0.0 or above",
+    "identifier": "ELDSEU",
+    "company": "InSight Mobile Data, Inc."
   },
   {
-    "device,model,software,identifier,company": "UNIS Drive,UNIS01,1.0 or higher,UNIS01,UNIS Technology LLC"
+    "device": "UNIS Drive",
+    "model": "UNIS01",
+    "software": "1.0 or higher",
+    "identifier": "UNIS01",
+    "company": "UNIS Technology LLC"
   },
   {
-    "device,model,software,identifier,company": "MegaELD,BlueLink,3.0.7,WLI001,United Bus Technology"
+    "device": "MegaELD",
+    "model": "BlueLink",
+    "software": "3.0.7",
+    "identifier": "WLI001",
+    "company": "United Bus Technology"
   },
   {
-    "device,model,software,identifier,company": ".eTracELD,LMU4230H,2.2,VB0G10,iConnect Inc."
+    "device": ".eTracELD",
+    "model": "LMU4230H",
+    "software": "2.2",
+    "identifier": "VB0G10",
+    "company": "iConnect Inc."
   },
   {
-    "device,model,software,identifier,company": "SP Logbook,VTSSPLB,1.0 or higher,SPLB01,IntelliShift"
+    "device": "SP Logbook",
+    "model": "VTSSPLB",
+    "software": "1.0 or higher",
+    "identifier": "SPLB01",
+    "company": "IntelliShift"
   },
   {
-    "device,model,software,identifier,company": "J. J. Keller ELD - Android Tablet 2.0,20C,Version 3 and higher,20C003,\"J. J. Keller & Associates, Inc.\""
+    "device": "J. J. Keller ELD - Android Tablet 2.0",
+    "model": "20C",
+    "software": "Version 3 and higher",
+    "identifier": "20C003",
+    "company": "J. J. Keller & Associates, Inc."
   },
   {
-    "device,model,software,identifier,company": "ELD by 3rd EYE,3rdEye0001,1.0.0.1837 and above,3rdEye,ELD by 3rd Eye"
+    "device": "ELD by 3rd EYE",
+    "model": "3rdEye0001",
+    "software": "1.0.0.1837 and above",
+    "identifier": "3rdEye",
+    "company": "ELD by 3rd Eye"
   },
   {
-    "device,model,software,identifier,company": ".ELDSmartPhone,LMU4230J,2.2,VB0G11,iConnect Inc."
+    "device": ".ELDSmartPhone",
+    "model": "LMU4230J",
+    "software": "2.2",
+    "identifier": "VB0G11",
+    "company": "iConnect Inc."
   },
   {
-    "device,model,software,identifier,company": "Rollingtrans ELD - ACCURATE ONE,RT-ONE-BT01,1.3.3.338,RTOA47,Rollingtrans"
+    "device": "Rollingtrans ELD - ACCURATE ONE",
+    "model": "RT-ONE-BT01",
+    "software": "1.3.3.338",
+    "identifier": "RTOA47",
+    "company": "Rollingtrans"
   },
   {
-    "device,model,software,identifier,company": "PRO-ELOG,PRO4230_HSPA,6.0 or higher,414230,\"Propel GPS, LLC\""
+    "device": "PRO-ELOG",
+    "model": "PRO4230_HSPA",
+    "software": "6.0 or higher",
+    "identifier": "414230",
+    "company": "Propel GPS, LLC"
   },
   {
-    "device,model,software,identifier,company": "IntegrityELD,ELD-GPS-LMU,1.0.1905.190710,INT001,Integrity Fleet Solutions"
+    "device": "IntegrityELD",
+    "model": "ELD-GPS-LMU",
+    "software": "1.0.1905.190710",
+    "identifier": "INT001",
+    "company": "Integrity Fleet Solutions"
   },
   {
-    "device,model,software,identifier,company": "Titan GPS Logbook,TT1800 ELD iOS,1905.190710 and up,THOS01,Certified Tracking Solutions"
+    "device": "Titan GPS Logbook",
+    "model": "TT1800 ELD iOS",
+    "software": "1905.190710 and up",
+    "identifier": "THOS01",
+    "company": "Certified Tracking Solutions"
   },
   {
-    "device,model,software,identifier,company": "Trimble FieldMaster Logs,FML002 (TVG 850 & Samsung),v3.0 or Higher,FML002,Trimble"
+    "device": "Trimble FieldMaster Logs",
+    "model": "FML002 (TVG 850 & Samsung)",
+    "software": "v3.0 or Higher",
+    "identifier": "FML002",
+    "company": "Trimble"
   },
   {
-    "device,model,software,identifier,company": "Vnomics ELD,ELD-550,15 or later,55015A,Vnomics Corp"
+    "device": "Vnomics ELD",
+    "model": "ELD-550",
+    "software": "15 or later",
+    "identifier": "55015A",
+    "company": "Vnomics Corp"
   },
   {
-    "device,model,software,identifier,company": "\"EDGE MDT\",iGbl E210,v. 55 and newer,IGBE61,iGlobal LLC"
+    "device": "\"EDGE MDT\"",
+    "model": "iGbl E210",
+    "software": "v. 55 and newer",
+    "identifier": "IGBE61",
+    "company": "iGlobal LLC"
   },
   {
-    "device,model,software,identifier,company": "KTELD Pro,GNX-6,1.1,kteldp,10207110 CANADA INC."
+    "device": "KTELD Pro",
+    "model": "GNX-6",
+    "software": "1.1",
+    "identifier": "kteldp",
+    "company": "10207110 CANADA INC."
   },
   {
-    "device,model,software,identifier,company": "Super ELD,ELD 2.0,2.19.4 or higher,2Xy8aB,Super Dispatch"
+    "device": "Super ELD",
+    "model": "ELD 2.0",
+    "software": "2.19.4 or higher",
+    "identifier": "2Xy8aB",
+    "company": "Super Dispatch"
   },
   {
-    "device,model,software,identifier,company": "Trimble FieldMaster Logs,FML003 (TVG 675 & Android tablet),v3.3 or higher,FML003,Trimble"
+    "device": "Trimble FieldMaster Logs",
+    "model": "FML003 (TVG 675 & Android tablet)",
+    "software": "v3.3 or higher",
+    "identifier": "FML003",
+    "company": "Trimble"
   },
   {
-    "device,model,software,identifier,company": "Trimble PULSE Driver Logs,TPDL002 (TVG675 and Android tablet),7.1 or higher,PDL002,Trimble"
+    "device": "Trimble PULSE Driver Logs",
+    "model": "TPDL002 (TVG675 and Android tablet)",
+    "software": "7.1 or higher",
+    "identifier": "PDL002",
+    "company": "Trimble"
   },
   {
-    "device,model,software,identifier,company": "Matrack SmartELD for iOS,MA3000,1.0 and above,I30V01,Matrack Inc."
+    "device": "Matrack SmartELD for iOS",
+    "model": "MA3000",
+    "software": "1.0 and above",
+    "identifier": "I30V01",
+    "company": "Matrack Inc."
   },
   {
-    "device,model,software,identifier,company": "Logbooks,ELD100,1.0.0,PLS100,2701545 Canada Inc."
+    "device": "Logbooks",
+    "model": "ELD100",
+    "software": "1.0.0",
+    "identifier": "PLS100",
+    "company": "2701545 Canada Inc."
   },
   {
-    "device,model,software,identifier,company": "LOG PLUS ELD,LRS,2.6.0 or up.,LRS148,Qitom Corp"
+    "device": "LOG PLUS ELD",
+    "model": "LRS",
+    "software": "2.6.0 or up.",
+    "identifier": "LRS148",
+    "company": "Qitom Corp"
   },
   {
-    "device,model,software,identifier,company": "ELD Fleet,L4000 with iOS,2116.210920 & up,ELDFLT,GPS Trackit"
+    "device": "ELD Fleet",
+    "model": "L4000 with iOS",
+    "software": "2116.210920 & up",
+    "identifier": "ELDFLT",
+    "company": "GPS Trackit"
   },
   {
-    "device,model,software,identifier,company": "InTouch ELD - iOS,Geometris,2116.210920 & up,ITELD1,InTouch"
+    "device": "InTouch ELD - iOS",
+    "model": "Geometris",
+    "software": "2116.210920 & up",
+    "identifier": "ITELD1",
+    "company": "InTouch"
   },
   {
-    "device,model,software,identifier,company": "InTouch ELD - Android,CalAmp 4230,3.0.2116.210920 & up,ITELD1,InTouch"
+    "device": "InTouch ELD - Android",
+    "model": "CalAmp 4230",
+    "software": "3.0.2116.210920 & up",
+    "identifier": "ITELD1",
+    "company": "InTouch"
   },
   {
-    "device,model,software,identifier,company": "Sam Freight ELD,SFR8,2.21-08 and later,SRS166,Sam Freight management LLC"
+    "device": "Sam Freight ELD",
+    "model": "SFR8",
+    "software": "2.21-08 and later",
+    "identifier": "SRS166",
+    "company": "Sam Freight management LLC"
   },
   {
-    "device,model,software,identifier,company": "Omnitracs Mobile Computing Platform,200,AA1839R or Later,MCP200,\"Omnitracs, LLC\""
+    "device": "Omnitracs Mobile Computing Platform",
+    "model": "200",
+    "software": "AA1839R or Later",
+    "identifier": "MCP200",
+    "company": "Omnitracs, LLC"
   },
   {
-    "device,model,software,identifier,company": "ELOG42,ERS,2.29 and later,ERS156,Leko INC"
+    "device": "ELOG42",
+    "model": "ERS",
+    "software": "2.29 and later",
+    "identifier": "ERS156",
+    "company": "Leko INC"
   },
   {
-    "device,model,software,identifier,company": "FIRST ELD,FRST,2.20.08 or higher.,FRS185,FIRST ELD LLC"
+    "device": "FIRST ELD",
+    "model": "FRST",
+    "software": "2.20.08 or higher.",
+    "identifier": "FRS185",
+    "company": "FIRST ELD LLC"
   },
   {
-    "device,model,software,identifier,company": "WORLD TRUCKING ELD,WRS,2.12-1 or up.,WRS196,WORLD TRUCKING LLC"
+    "device": "WORLD TRUCKING ELD",
+    "model": "WRS",
+    "software": "2.12-1 or up.",
+    "identifier": "WRS196",
+    "company": "WORLD TRUCKING LLC"
   },
   {
-    "device,model,software,identifier,company": "Astus ELD,iOS & Astus,1.0.2106.210505.1,AELD01,Astus/ETL Electronique"
+    "device": "Astus ELD",
+    "model": "iOS & Astus",
+    "software": "1.0.2106.210505.1",
+    "identifier": "AELD01",
+    "company": "Astus/ETL Electronique"
   },
   {
-    "device,model,software,identifier,company": "LB Tech HOS (Android ELM327),LBT26009,3.0.2112.210712+,ELDLB1,LB Technology Inc."
+    "device": "LB Tech HOS (Android ELM327)",
+    "model": "LBT26009",
+    "software": "3.0.2112.210712+",
+    "identifier": "ELDLB1",
+    "company": "LB Technology Inc."
   },
   {
-    "device,model,software,identifier,company": "SECURE ELD,SRS,2.25.1 or higher,SRS224,WBCS GROUP LLC"
+    "device": "SECURE ELD",
+    "model": "SRS",
+    "software": "2.25.1 or higher",
+    "identifier": "SRS224",
+    "company": "WBCS GROUP LLC"
   },
   {
-    "device,model,software,identifier,company": "Fleet Hawks ELD,FHI569,196,FHUSA1,Fleet Hawks Inc."
+    "device": "Fleet Hawks ELD",
+    "model": "FHI569",
+    "software": "196",
+    "identifier": "FHUSA1",
+    "company": "Fleet Hawks Inc."
   },
   {
-    "device,model,software,identifier,company": "Command Alkon Trackit,CATT01,1.23.1 and Above,CATT01,\"Gorilla Fleet Safety, LLC\""
+    "device": "Command Alkon Trackit",
+    "model": "CATT01",
+    "software": "1.23.1 and Above",
+    "identifier": "CATT01",
+    "company": "Gorilla Fleet Safety, LLC"
   },
   {
-    "device,model,software,identifier,company": "LionEight ELD,VGG,3.2.1 and higher,RIDER8,Darex Solutions"
+    "device": "LionEight ELD",
+    "model": "VGG",
+    "software": "3.2.1 and higher",
+    "identifier": "RIDER8",
+    "company": "Darex Solutions"
   },
   {
-    "device,model,software,identifier,company": "ELD VOLT,ERS,2.91.1 or above,ERS246,Power Deal Corp"
+    "device": "ELD VOLT",
+    "model": "ERS",
+    "software": "2.91.1 or above",
+    "identifier": "ERS246",
+    "company": "Power Deal Corp"
   },
   {
-    "device,model,software,identifier,company": "Black Bear ELD,BRS,2.0 or Higher,BRS254,Black Bear ELD"
+    "device": "Black Bear ELD",
+    "model": "BRS",
+    "software": "2.0 or Higher",
+    "identifier": "BRS254",
+    "company": "Black Bear ELD"
   },
   {
-    "device,model,software,identifier,company": "CI ELD LOGS,CILGS,2.14.8 or higher,CRS270,CV Options LLC"
+    "device": "CI ELD LOGS",
+    "model": "CILGS",
+    "software": "2.14.8 or higher",
+    "identifier": "CRS270",
+    "company": "CV Options LLC"
   },
   {
-    "device,model,software,identifier,company": "ROAD STAR SOLUTIONS,RSSE01,RSSEA1.0,RSSA01,ROAD STAR INC."
+    "device": "ROAD STAR SOLUTIONS",
+    "model": "RSSE01",
+    "software": "RSSEA1.0",
+    "identifier": "RSSA01",
+    "company": "ROAD STAR INC."
   },
   {
-    "device,model,software,identifier,company": "Hours Of Service,Android & CalAmp Veosphere,3.0.2116.210920,HOS002,\"Azuga, Inc.\""
+    "device": "Hours Of Service",
+    "model": "Android & CalAmp Veosphere",
+    "software": "3.0.2116.210920",
+    "identifier": "HOS002",
+    "company": "Azuga, Inc."
   },
   {
-    "device,model,software,identifier,company": "Hours Of Service,iOS & ATrack AX7B,2116.21092,HOS002,\"Azuga, Inc.\""
+    "device": "Hours Of Service",
+    "model": "iOS & ATrack AX7B",
+    "software": "2116.21092",
+    "identifier": "HOS002",
+    "company": "Azuga, Inc."
   },
   {
-    "device,model,software,identifier,company": "Hours of Service,iOS and CalAmp 3640,2116.21092,HOS002,\"Azuga, Inc.\""
+    "device": "Hours of Service",
+    "model": "iOS and CalAmp 3640",
+    "software": "2116.21092",
+    "identifier": "HOS002",
+    "company": "Azuga, Inc."
   },
   {
-    "device,model,software,identifier,company": "COLUMBUS ELD,C-US,2.199.51 and higher,CMB388,Columbus ELD"
+    "device": "COLUMBUS ELD",
+    "model": "C-US",
+    "software": "2.199.51 and higher",
+    "identifier": "CMB388",
+    "company": "Columbus ELD"
   },
   {
-    "device,model,software,identifier,company": "KAMI ELD,KAME-X456,2.23-17 or later,KAM683,KAMI ELD"
+    "device": "KAMI ELD",
+    "model": "KAME-X456",
+    "software": "2.23-17 or later",
+    "identifier": "KAM683",
+    "company": "KAMI ELD"
   },
   {
-    "device,model,software,identifier,company": "Hours Of Service,iOS & Xirgo,2116.21092,HOS002,\"Azuga, Inc.\""
+    "device": "Hours Of Service",
+    "model": "iOS & Xirgo",
+    "software": "2116.21092",
+    "identifier": "HOS002",
+    "company": "Azuga, Inc."
   },
   {
-    "device,model,software,identifier,company": "Hours Of Service,Android & Geotab,3.0.2116.210920,HOS002,\"Azuga, Inc.\""
+    "device": "Hours Of Service",
+    "model": "Android & Geotab",
+    "software": "3.0.2116.210920",
+    "identifier": "HOS002",
+    "company": "Azuga, Inc."
   },
   {
-    "device,model,software,identifier,company": "Xplore ELD,XPLELD,3.25.0 and higher,XPLORE,Xplore Tech Inc"
+    "device": "Xplore ELD",
+    "model": "XPLELD",
+    "software": "3.25.0 and higher",
+    "identifier": "XPLORE",
+    "company": "Xplore Tech Inc"
   },
   {
-    "device,model,software,identifier,company": "QUICK ELOGS,QE1000,2.87.06 or up,QLG830,AV MANAGEMENT LLC"
+    "device": "QUICK ELOGS",
+    "model": "QE1000",
+    "software": "2.87.06 or up",
+    "identifier": "QLG830",
+    "company": "AV MANAGEMENT LLC"
   },
   {
-    "device,model,software,identifier,company": "Inthinc Connect,WS850,3.5,ELD850,ORBCOMM"
+    "device": "Inthinc Connect",
+    "model": "WS850",
+    "software": "3.5",
+    "identifier": "ELD850",
+    "company": "ORBCOMM"
   },
   {
-    "device,model,software,identifier,company": "AllwaysTrack ELD,ALLTRE,2.6 and above,ALTELD,\"Gorilla Fleet Safety, LLC\""
+    "device": "AllwaysTrack ELD",
+    "model": "ALLTRE",
+    "software": "2.6 and above",
+    "identifier": "ALTELD",
+    "company": "Gorilla Fleet Safety, LLC"
   },
   {
-    "device,model,software,identifier,company": "ABC PRO ELD,ELDAC,1.0.23,ABC183,ABC ELD LLC"
+    "device": "ABC PRO ELD",
+    "model": "ELDAC",
+    "software": "1.0.23",
+    "identifier": "ABC183",
+    "company": "ABC ELD LLC"
   },
   {
-    "device,model,software,identifier,company": "UTRUCKIN,PT30,1.23,UTRUCK,UTRUCKIN INC"
+    "device": "UTRUCKIN",
+    "model": "PT30",
+    "software": "1.23",
+    "identifier": "UTRUCK",
+    "company": "UTRUCKIN INC"
   },
   {
-    "device,model,software,identifier,company": "Dumax ELD,FMB001,1,FMB01A,DUMAX GPS"
+    "device": "Dumax ELD",
+    "model": "FMB001",
+    "software": "1",
+    "identifier": "FMB01A",
+    "company": "DUMAX GPS"
   },
   {
-    "device,model,software,identifier,company": "CrownMiles E-log,CRWN10,2.114 or higher,CRW923,US ELOG SOLUTIONS INC"
+    "device": "CrownMiles E-log",
+    "model": "CRWN10",
+    "software": "2.114 or higher",
+    "identifier": "CRW923",
+    "company": "US ELOG SOLUTIONS INC"
   },
   {
-    "device,model,software,identifier,company": "NEW ELD WORLD,NEW 001,2.13.5 or Higher,NEW001,NEW ELD WORLD INC"
+    "device": "NEW ELD WORLD",
+    "model": "NEW 001",
+    "software": "2.13.5 or Higher",
+    "identifier": "NEW001",
+    "company": "NEW ELD WORLD INC"
   },
   {
-    "device,model,software,identifier,company": "ASMebook,AGE001,1.12,ASMGPS,Auto Security & Monitoring Inc"
+    "device": "ASMebook",
+    "model": "AGE001",
+    "software": "1.12",
+    "identifier": "ASMGPS",
+    "company": "Auto Security & Monitoring Inc"
   },
   {
-    "device,model,software,identifier,company": "StreetEagle ELD with Samsung Galaxy Tab E (Verizon),ELDSAM,1.1.0.0 or above,ELDSAM,\"InSight Mobile Data, Inc.\""
+    "device": "StreetEagle ELD with Samsung Galaxy Tab E (Verizon)",
+    "model": "ELDSAM",
+    "software": "1.1.0.0 or above",
+    "identifier": "ELDSAM",
+    "company": "InSight Mobile Data, Inc."
   },
   {
-    "device,model,software,identifier,company": "AwareGPS- ELD,AGAW01,1.4.72 or higher,AGAW01,AwareGPS"
+    "device": "AwareGPS- ELD",
+    "model": "AGAW01",
+    "software": "1.4.72 or higher",
+    "identifier": "AGAW01",
+    "company": "AwareGPS"
   },
   {
-    "device,model,software,identifier,company": "Titan GPS Logbook,TT1800 ELD Android,1.0.1905.190710 +,THOS01,Certified Tracking Solutions"
+    "device": "Titan GPS Logbook",
+    "model": "TT1800 ELD Android",
+    "software": "1.0.1905.190710 +",
+    "identifier": "THOS01",
+    "company": "Certified Tracking Solutions"
   },
   {
-    "device,model,software,identifier,company": "GpsBorder eLog,BlueLink,4.3.3,WLI001,GpsBorder"
+    "device": "GpsBorder eLog",
+    "model": "BlueLink",
+    "software": "4.3.3",
+    "identifier": "WLI001",
+    "company": "GpsBorder"
   },
   {
-    "device,model,software,identifier,company": "SyncUP FLEET HOS,SyncUP FLEET HOS 1.0,4.1,TMOELD,\"T-Mobile USA, Inc.\""
+    "device": "SyncUP FLEET HOS",
+    "model": "SyncUP FLEET HOS 1.0",
+    "software": "4.1",
+    "identifier": "TMOELD",
+    "company": "T-Mobile USA, Inc."
   },
   {
-    "device,model,software,identifier,company": "Versalog,V1000,1.2.0,VERSA1,Brian Martin"
+    "device": "Versalog",
+    "model": "V1000",
+    "software": "1.2.0",
+    "identifier": "VERSA1",
+    "company": "Brian Martin"
   },
   {
-    "device,model,software,identifier,company": "Xpert ELD,N775G,2.1,0X2P3R,XPERT-IT SOLUTIONS INC."
+    "device": "Xpert ELD",
+    "model": "N775G",
+    "software": "2.1",
+    "identifier": "0X2P3R",
+    "company": "XPERT-IT SOLUTIONS INC."
   },
   {
-    "device,model,software,identifier,company": "BSM Drive,ACMP01,6.0 or higher,ACMP01,BSM Technologies Ltd."
+    "device": "BSM Drive",
+    "model": "ACMP01",
+    "software": "6.0 or higher",
+    "identifier": "ACMP01",
+    "company": "BSM Technologies Ltd."
   },
   {
-    "device,model,software,identifier,company": "Trimble TrimFleet Mobile TVG950,TFM002 (TVG 950 & Samsung or TCT Display),v6.0.1A,TFM002,Trimble"
+    "device": "Trimble TrimFleet Mobile TVG950",
+    "model": "TFM002 (TVG 950 & Samsung or TCT Display)",
+    "software": "v6.0.1A",
+    "identifier": "TFM002",
+    "company": "Trimble"
   },
   {
-    "device,model,software,identifier,company": "PeopleNet Mobile Gateway - eDriver Logs ELD (for WinCE),PMG002,.19xxx or higher,PMG002,PeopleNet"
+    "device": "PeopleNet Mobile Gateway - eDriver Logs ELD (for WinCE)",
+    "model": "PMG002",
+    "software": ".19xxx or higher",
+    "identifier": "PMG002",
+    "company": "PeopleNet"
   },
   {
-    "device,model,software,identifier,company": "OnCommand(R) Connection Electronic Driver Log,XT6376 � AT&T LTE/3G,1.1 and higher,OCC001,\"Navistar, Inc.\""
+    "device": "OnCommand(R) Connection Electronic Driver Log",
+    "model": "XT6376 – AT&T LTE/3G",
+    "software": "1.1 and higher",
+    "identifier": "OCC001",
+    "company": "Navistar, Inc."
   },
   {
-    "device,model,software,identifier,company": "BSM ELD,\"SFM7000 or RI7 or GO7, GO8 (by Geotab)\",1.0 and newer,BSMELD,BSM Technologies Ltd."
+    "device": "BSM ELD",
+    "model": "SFM7000 or RI7 or GO7, GO8 (by Geotab)",
+    "software": "1.0 and newer",
+    "identifier": "BSMELD",
+    "company": "BSM Technologies Ltd."
   },
   {
-    "device,model,software,identifier,company": "\"EDGE MDT\",IGBL-E215,v. 55 or higher,IGBE61,iGlobal LLC"
+    "device": "\"EDGE MDT\"",
+    "model": "IGBL-E215",
+    "software": "v. 55 or higher",
+    "identifier": "IGBE61",
+    "company": "iGlobal LLC"
   },
   {
-    "device,model,software,identifier,company": "OnCommand(R) Connection Electronic Driver Log,XT6300 or Higher,1.1 and higher,OCC001,\"Navistar, Inc.\""
+    "device": "OnCommand(R) Connection Electronic Driver Log",
+    "model": "XT6300 or Higher",
+    "software": "1.1 and higher",
+    "identifier": "OCC001",
+    "company": "Navistar, Inc."
   },
   {
-    "device,model,software,identifier,company": "HawkEye ELD IOSIX,HELD01,V2.0.0,HELD02,Hawk Eye Log Global Technology Ltd"
+    "device": "HawkEye ELD IOSIX",
+    "model": "HELD01",
+    "software": "V2.0.0",
+    "identifier": "HELD02",
+    "company": "Hawk Eye Log Global Technology Ltd"
   },
   {
-    "device,model,software,identifier,company": "RELIABLE ELD,RRS,2.34 and up.,RRS121,AXEL WAY LLC"
+    "device": "RELIABLE ELD",
+    "model": "RRS",
+    "software": "2.34 and up.",
+    "identifier": "RRS121",
+    "company": "AXEL WAY LLC"
   },
   {
-    "device,model,software,identifier,company": "TruckishELD,TE1,1.1,TRUELD,Truckish"
+    "device": "TruckishELD",
+    "model": "TE1",
+    "software": "1.1",
+    "identifier": "TRUELD",
+    "company": "Truckish"
   },
   {
-    "device,model,software,identifier,company": "Axis TMS Logbook,AX ONE,1.0.1905.190614,AXIS01,Axis TMS Corp"
+    "device": "Axis TMS Logbook",
+    "model": "AX ONE",
+    "software": "1.0.1905.190614",
+    "identifier": "AXIS01",
+    "company": "Axis TMS Corp"
   },
   {
-    "device,model,software,identifier,company": "Compliance Now,Android & CalAmp Veosphere,1.0.1905.190710,GEO001,Geosavi ELD"
+    "device": "Compliance Now",
+    "model": "Android & CalAmp Veosphere",
+    "software": "1.0.1905.190710",
+    "identifier": "GEO001",
+    "company": "Geosavi ELD"
   },
   {
-    "device,model,software,identifier,company": "Red Dog Elog,RD0001,3.0.2116.210920,RD0001,Smart IOT Technology LLD dba Reddog Logistics"
+    "device": "Red Dog Elog",
+    "model": "RD0001",
+    "software": "3.0.2116.210920",
+    "identifier": "RD0001",
+    "company": "Smart IOT Technology LLD dba Reddog Logistics"
   },
   {
-    "device,model,software,identifier,company": "HCSSELD,GEO84A,1.0.1816.180904,GEO84A,HCSS"
+    "device": "HCSSELD",
+    "model": "GEO84A",
+    "software": "1.0.1816.180904",
+    "identifier": "GEO84A",
+    "company": "HCSS"
   },
   {
-    "device,model,software,identifier,company": "ELD logbook ISPP,CTELD2,3.0.2116.210920,CTELD2,I.S.P.P. 9675868 Canada Inc."
+    "device": "ELD logbook ISPP",
+    "model": "CTELD2",
+    "software": "3.0.2116.210920",
+    "identifier": "CTELD2",
+    "company": "I.S.P.P. 9675868 Canada Inc."
   },
   {
-    "device,model,software,identifier,company": "ELD Fleet,iOS & Pacific Track,2116.210920 & up,ELDFLT,GPS Trackit"
+    "device": "ELD Fleet",
+    "model": "iOS & Pacific Track",
+    "software": "2116.210920 & up",
+    "identifier": "ELDFLT",
+    "company": "GPS Trackit"
   },
   {
-    "device,model,software,identifier,company": "M2MIM ELD,M2M018 Geometris,1.0.2022.201130 +,M2M018,AAMP Global (Formerly M2M In Motion)"
+    "device": "M2MIM ELD",
+    "model": "M2M018 Geometris",
+    "software": "1.0.2022.201130 +",
+    "identifier": "M2M018",
+    "company": "AAMP Global (Formerly M2M In Motion)"
   },
   {
-    "device,model,software,identifier,company": "ELD Fleet,iOS & CalAmp4230,2116.210920 & up,ELDFLT,GPS Trackit"
+    "device": "ELD Fleet",
+    "model": "iOS & CalAmp4230",
+    "software": "2116.210920 & up",
+    "identifier": "ELDFLT",
+    "company": "GPS Trackit"
   },
   {
-    "device,model,software,identifier,company": "InTouch ELD - Android,Pacific Track,3.0.2116.210920 & up,ITELD1,InTouch"
+    "device": "InTouch ELD - Android",
+    "model": "Pacific Track",
+    "software": "3.0.2116.210920 & up",
+    "identifier": "ITELD1",
+    "company": "InTouch"
   },
   {
-    "device,model,software,identifier,company": "BLUE STAR ELD,BRS,2.71.44 or above,BRS153,BLUE STAR ELD INC"
+    "device": "BLUE STAR ELD",
+    "model": "BRS",
+    "software": "2.71.44 or above",
+    "identifier": "BRS153",
+    "company": "BLUE STAR ELD INC"
   },
   {
-    "device,model,software,identifier,company": "ELD Fleet,R3001,1.0.2011.200727,RAV001,Raven"
+    "device": "ELD Fleet",
+    "model": "R3001",
+    "software": "1.0.2011.200727",
+    "identifier": "RAV001",
+    "company": "Raven"
   },
   {
-    "device,model,software,identifier,company": "RT ELD Plus - ACCURATE PLUS,RT-PLUS-BLE3647,1.4,RTPS47,Rollingtrans"
+    "device": "RT ELD Plus - ACCURATE PLUS",
+    "model": "RT-PLUS-BLE3647",
+    "software": "1.4",
+    "identifier": "RTPS47",
+    "company": "Rollingtrans"
   },
   {
-    "device,model,software,identifier,company": "CN ELD,CNCTNOW,2.101.82 and above,CRS235,ELD CONNECTION"
+    "device": "CN ELD",
+    "model": "CNCTNOW",
+    "software": "2.101.82 and above",
+    "identifier": "CRS235",
+    "company": "ELD CONNECTION"
   },
   {
-    "device,model,software,identifier,company": "Keep Truckin,LBB-3.5CA,18.0 and higher,KTIELD,Satinder Singh"
+    "device": "Keep Truckin",
+    "model": "LBB-3.5CA",
+    "software": "18.0 and higher",
+    "identifier": "KTIELD",
+    "company": "Satinder Singh"
   },
   {
-    "device,model,software,identifier,company": "Shotgun Rider,SR1,1.79 or higher,SR_MTN,\"Messenger Terabit Networks, Inc.\""
+    "device": "Shotgun Rider",
+    "model": "SR1",
+    "software": "1.79 or higher",
+    "identifier": "SR_MTN",
+    "company": "Messenger Terabit Networks, Inc."
   },
   {
-    "device,model,software,identifier,company": "TST 1 ELD,TRS,2.43.3,TRS220,TST GROUP INC."
+    "device": "TST 1 ELD",
+    "model": "TRS",
+    "software": "2.43.3",
+    "identifier": "TRS220",
+    "company": "TST GROUP INC."
   },
   {
-    "device,model,software,identifier,company": "Gorilla Safety Express,WF-ANDP,2.6 and Above,WFAND3,\"Gorilla Fleet Safety, LLC\""
+    "device": "Gorilla Safety Express",
+    "model": "WF-ANDP",
+    "software": "2.6 and Above",
+    "identifier": "WFAND3",
+    "company": "Gorilla Fleet Safety, LLC"
   },
   {
-    "device,model,software,identifier,company": "MasterELD,MELD04,MELDA4.0,MEPT04,NATIONAL TRANSPORTATION PARTNERS LLC"
+    "device": "MasterELD",
+    "model": "MELD04",
+    "software": "MELDA4.0",
+    "identifier": "MEPT04",
+    "company": "NATIONAL TRANSPORTATION PARTNERS LLC"
   },
   {
-    "device,model,software,identifier,company": "Trucker Path ELD Pro,Trucker Path ELD Pro,1.4.2 and Above,TPPro2,\"Gorilla Fleet Safety, LLC\""
+    "device": "Trucker Path ELD Pro",
+    "model": "Trucker Path ELD Pro",
+    "software": "1.4.2 and Above",
+    "identifier": "TPPro2",
+    "company": "Gorilla Fleet Safety, LLC"
   },
   {
-    "device,model,software,identifier,company": "RT ELD Plus - ACCURATE PLUS SE,RT-PLUS-BLE1200,1.4,RTPS12,Rollingtrans"
+    "device": "RT ELD Plus - ACCURATE PLUS SE",
+    "model": "RT-PLUS-BLE1200",
+    "software": "1.4",
+    "identifier": "RTPS12",
+    "company": "Rollingtrans"
   },
   {
-    "device,model,software,identifier,company": "FALCON ELD,FTX ELD,1.0.0,FTX007,Falcon Telematics LLC"
+    "device": "FALCON ELD",
+    "model": "FTX ELD",
+    "software": "1.0.0",
+    "identifier": "FTX007",
+    "company": "Falcon Telematics LLC"
   },
   {
-    "device,model,software,identifier,company": "All-Ways Track,AWT01,2.4,AWTELD,\"ALL-WAYS TRACK, LLC.\""
+    "device": "All-Ways Track",
+    "model": "AWT01",
+    "software": "2.4",
+    "identifier": "AWTELD",
+    "company": "ALL-WAYS TRACK, LLC."
   },
   {
-    "device,model,software,identifier,company": "PREMIUM ELD,PMM,2.22.4 or above,PMM492,ART KILIM INC"
+    "device": "PREMIUM ELD",
+    "model": "PMM",
+    "software": "2.22.4 or above",
+    "identifier": "PMM492",
+    "company": "ART KILIM INC"
   },
   {
-    "device,model,software,identifier,company": "Vector ELD iOS,PT30,1.01.01,VCTR10,Vector ELD"
+    "device": "Vector ELD iOS",
+    "model": "PT30",
+    "software": "1.01.01",
+    "identifier": "VCTR10",
+    "company": "Vector ELD"
   },
   {
-    "device,model,software,identifier,company": "Mountain ELD,MT01,4.1.6,MTIA01,Alaska Safety Inc"
+    "device": "Mountain ELD",
+    "model": "MT01",
+    "software": "4.1.6",
+    "identifier": "MTIA01",
+    "company": "Alaska Safety Inc"
   },
   {
-    "device,model,software,identifier,company": "24HOS ELD / Android,PT30,1.0.01,024HOS,24HOS ELD"
+    "device": "24HOS ELD / Android",
+    "model": "PT30",
+    "software": "1.0.01",
+    "identifier": "024HOS",
+    "company": "24HOS ELD"
   },
   {
-    "device,model,software,identifier,company": "888 ELD,EIG8T,2.95.6 higher,8RS262,MAUMAU LLC"
+    "device": "888 ELD",
+    "model": "EIG8T",
+    "software": "2.95.6 higher",
+    "identifier": "8RS262",
+    "company": "MAUMAU LLC"
   },
   {
-    "device,model,software,identifier,company": "MYLOGS ELD,MYLGS2,2,MRS202,Mylogs Inc."
+    "device": "MYLOGS ELD",
+    "model": "MYLGS2",
+    "software": "2",
+    "identifier": "MRS202",
+    "company": "Mylogs Inc."
   },
   {
-    "device,model,software,identifier,company": "Hours of Service,iOS & Trackit,2116.21092,HOS002,\"Azuga, Inc.\""
+    "device": "Hours of Service",
+    "model": "iOS & Trackit",
+    "software": "2116.21092",
+    "identifier": "HOS002",
+    "company": "Azuga, Inc."
   },
   {
-    "device,model,software,identifier,company": "Hours Of Service,Android & Digi WVA,3.0.2116.210920,HOS002,\"Azuga, Inc.\""
+    "device": "Hours Of Service",
+    "model": "Android & Digi WVA",
+    "software": "3.0.2116.210920",
+    "identifier": "HOS002",
+    "company": "Azuga, Inc."
   },
   {
-    "device,model,software,identifier,company": "Hours Of Service,Android & ATrack AX7B,3.0.2116.210920,HOS002,\"Azuga, Inc.\""
+    "device": "Hours Of Service",
+    "model": "Android & ATrack AX7B",
+    "software": "3.0.2116.210920",
+    "identifier": "HOS002",
+    "company": "Azuga, Inc."
   },
   {
-    "device,model,software,identifier,company": "Hours Of Service,iOS & ATrack AX11,2116.21092,HOS002,\"Azuga, Inc.\""
+    "device": "Hours Of Service",
+    "model": "iOS & ATrack AX11",
+    "software": "2116.21092",
+    "identifier": "HOS002",
+    "company": "Azuga, Inc."
   },
   {
-    "device,model,software,identifier,company": "Hours Of Service,Android & BAFX/ELM327,3.0.2116.210920,HOS002,\"Azuga, Inc.\""
+    "device": "Hours Of Service",
+    "model": "Android & BAFX/ELM327",
+    "software": "3.0.2116.210920",
+    "identifier": "HOS002",
+    "company": "Azuga, Inc."
   },
   {
-    "device,model,software,identifier,company": "MiX ELD Driver Logs,MDL1,7.1 or higher,MDL001,Trimble"
+    "device": "MiX ELD Driver Logs",
+    "model": "MDL1",
+    "software": "7.1 or higher",
+    "identifier": "MDL001",
+    "company": "Trimble"
   },
   {
-    "device,model,software,identifier,company": "TRUE LOGBOOK,2TRUL,2.22-1 or up,TRL584,Clean Aura Corp"
+    "device": "TRUE LOGBOOK",
+    "model": "2TRUL",
+    "software": "2.22-1 or up",
+    "identifier": "TRL584",
+    "company": "Clean Aura Corp"
   },
   {
-    "device,model,software,identifier,company": "Keystone by Irdeto with Geotab Drive App,\"GO9, GO9B\",11.0 or above,IRDKST,Keystone by Irdeto"
+    "device": "Keystone by Irdeto with Geotab Drive App",
+    "model": "GO9, GO9B",
+    "software": "11.0 or above",
+    "identifier": "IRDKST",
+    "company": "Keystone by Irdeto"
   },
   {
-    "device,model,software,identifier,company": "11,22,33,123456,\"SOAR Solutions, Inc.\""
+    "device": "11",
+    "model": "22",
+    "software": "33",
+    "identifier": "123456",
+    "company": "SOAR Solutions, Inc."
   },
   {
-    "device,model,software,identifier,company": "11,22,33,123456,\"SOAR Solutions, Inc.\""
+    "device": "11",
+    "model": "22",
+    "software": "33",
+    "identifier": "123456",
+    "company": "SOAR Solutions, Inc."
   },
   {
-    "device,model,software,identifier,company": "11,22,33,123456,\"SOAR Solutions, Inc.\""
+    "device": "11",
+    "model": "22",
+    "software": "33",
+    "identifier": "123456",
+    "company": "SOAR Solutions, Inc."
   },
   {
-    "device,model,software,identifier,company": "LorryTM ELD,LTM-TRK-001,187110520,87-001,Lorry Time"
+    "device": "LorryTM ELD",
+    "model": "LTM-TRK-001",
+    "software": "187110520",
+    "identifier": "87-001",
+    "company": "Lorry Time"
   },
   {
-    "device,model,software,identifier,company": "LorryTM ELD,LTM-TRK-001,187110520,87-001,Lorry Time"
+    "device": "LorryTM ELD",
+    "model": "LTM-TRK-001",
+    "software": "187110520",
+    "identifier": "87-001",
+    "company": "Lorry Time"
   },
   {
-    "device,model,software,identifier,company": "Elite Power Unit AI,EPU001,1,EPU001,Elite Power Unit LLC"
+    "device": "Elite Power Unit AI",
+    "model": "EPU001",
+    "software": "1",
+    "identifier": "EPU001",
+    "company": "Elite Power Unit LLC"
   },
   {
-    "device,model,software,identifier,company": "LAST MINUTE ELD,360-LM,2.96.33 and up,LMN932,Last Minute ELD"
+    "device": "LAST MINUTE ELD",
+    "model": "360-LM",
+    "software": "2.96.33 and up",
+    "identifier": "LMN932",
+    "company": "Last Minute ELD"
   },
   {
-    "device,model,software,identifier,company": "ELD ORIENT,ORIENT17,1.0.0 and higher,ORNT77,SarkisTruck LLC"
+    "device": "ELD ORIENT",
+    "model": "ORIENT17",
+    "software": "1.0.0 and higher",
+    "identifier": "ORNT77",
+    "company": "SarkisTruck LLC"
   },
   {
-    "device,model,software,identifier,company": "Green Light ELD,\"PT30, IOSiX\",1.01.01 or higher,GLEHOS,Green Light ELD LLC"
+    "device": "Green Light ELD",
+    "model": "PT30, IOSiX",
+    "software": "1.01.01 or higher",
+    "identifier": "GLEHOS",
+    "company": "Green Light ELD LLC"
   },
   {
-    "device,model,software,identifier,company": "eagleye eld,Eagleye 1,EA 1.0 or higher,EAG101,truckspot inc"
+    "device": "eagleye eld",
+    "model": "Eagleye 1",
+    "software": "EA 1.0 or higher",
+    "identifier": "EAG101",
+    "company": "truckspot inc"
   }
 ]
